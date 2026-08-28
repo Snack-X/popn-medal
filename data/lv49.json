@@ -1,0 +1,798 @@
+{
+ "level": 49,
+ "updated": "2026-08-27",
+ "songs": [
+  {
+   "key": "I'm on Fire::EX",
+   "title": "I'm on Fire",
+   "genre": "ヘビーメタル",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.936"
+  },
+  {
+   "key": "ブタパンチのテーマ::EX",
+   "title": "ブタパンチのテーマ",
+   "genre": "オイパンク0",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.424"
+  },
+  {
+   "key": "Übertreffen::EX",
+   "title": "Übertreffen",
+   "genre": "プログレッシブバロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.041"
+  },
+  {
+   "key": "neu::EX",
+   "title": "neu",
+   "genre": "ニエンテ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.587"
+  },
+  {
+   "key": "Geiselhaus::EX",
+   "title": "Geiselhaus",
+   "genre": "メタリックオペラ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.147"
+  },
+  {
+   "key": "BabeL 〜Next Story〜::EX",
+   "title": "BabeL 〜Next Story〜",
+   "genre": "スケールアウト",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.704"
+  },
+  {
+   "key": "Remain::EX",
+   "title": "Remain",
+   "genre": "ルイナススピリチュアル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.302"
+  },
+  {
+   "key": "Eine Haube 〜聖地の果てにあるもの〜::EX",
+   "title": "Eine Haube 〜聖地の果てにあるもの〜",
+   "genre": "ヴェラム",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.755"
+  },
+  {
+   "key": "天空の夜明け::EX",
+   "title": "天空の夜明け",
+   "genre": "アンセム",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.220"
+  },
+  {
+   "key": "生命の焔纏いて::EX",
+   "title": "生命の焔纏いて",
+   "genre": "インボルク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.016"
+  },
+  {
+   "key": "C18H27NO3::EX",
+   "title": "C18H27NO3",
+   "genre": "C18H27NO3",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.147"
+  },
+  {
+   "key": "終末を追う者::EX",
+   "title": "終末を追う者",
+   "genre": "ジャッジメント",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.082"
+  },
+  {
+   "key": "Zirkfied::EX",
+   "title": "Zirkfied",
+   "genre": "スペースレクイエム",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.575"
+  },
+  {
+   "key": "アストライアの双皿::EX",
+   "title": "アストライアの双皿",
+   "genre": "ゾディアックオラクル7",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.323"
+  },
+  {
+   "key": "Elemental Creation::EX",
+   "title": "Elemental Creation",
+   "genre": "ハードルネッサンス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.025"
+  },
+  {
+   "key": "IX::EX",
+   "title": "IX",
+   "genre": "ブラッドメタル",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.702"
+  },
+  {
+   "key": "perditus†paradisus::EX",
+   "title": "perditus†paradisus",
+   "genre": "アンセムコア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.253"
+  },
+  {
+   "key": "QuoN::EX",
+   "title": "QuoN",
+   "genre": "エタニティ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.235"
+  },
+  {
+   "key": "Innocence::EX",
+   "title": "Innocence",
+   "genre": "エフェメラル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.082"
+  },
+  {
+   "key": "RINИE::EX",
+   "title": "RINИE",
+   "genre": "シンフォニックセイバー",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.075"
+  },
+  {
+   "key": "DIAVOLO::EX",
+   "title": "DIAVOLO",
+   "genre": "トランセンデンタルエチュード",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.232"
+  },
+  {
+   "key": "ジオメトリック∮ティーパーティー::EX",
+   "title": "ジオメトリック∮ティーパーティー",
+   "genre": "カオステイスト",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.409"
+  },
+  {
+   "key": "trideca::EX",
+   "title": "trideca",
+   "genre": "ゾディアックパラレル13",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.408"
+  },
+  {
+   "key": "恋歌疾風！かるたクイーンいろは::EX",
+   "title": "恋歌疾風！かるたクイーンいろは",
+   "genre": "ハイスピードラブ一首",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.160"
+  },
+  {
+   "key": "激走！！ヤング☆ダンプ！::EX",
+   "title": "激走！！ヤング☆ダンプ！",
+   "genre": "パワーダンプ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.519"
+  },
+  {
+   "key": "CHERNOBOG::EX",
+   "title": "CHERNOBOG",
+   "genre": "ビーストナイトメア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.208"
+  },
+  {
+   "key": "StrayedCatz::EX",
+   "title": "StrayedCatz",
+   "genre": "ファンタジー",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.212"
+  },
+  {
+   "key": "Triple Counter::EX",
+   "title": "Triple Counter",
+   "genre": "リスク+バキューム",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.255"
+  },
+  {
+   "key": "SailRen::EX",
+   "title": "SailRen",
+   "genre": "アクアティックアリア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.800"
+  },
+  {
+   "key": "24/7 Popperz::EX",
+   "title": "24/7 Popperz",
+   "genre": "アディクティヴショータイム",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.067"
+  },
+  {
+   "key": "Sky High::EX",
+   "title": "Sky High",
+   "genre": "アンセム",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.662"
+  },
+  {
+   "key": "INF-B《L-aste-R》::EX",
+   "title": "INF-B《L-aste-R》",
+   "genre": "インフィニットブラスター",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.192"
+  },
+  {
+   "key": "Black Emperor::EX",
+   "title": "Black Emperor",
+   "genre": "エグゾーストクライマックスコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.514"
+  },
+  {
+   "key": "未完成ノ蒸氣驅動乙女::EX",
+   "title": "未完成ノ蒸氣驅動乙女",
+   "genre": "オービタルスチームパンク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.180"
+  },
+  {
+   "key": "the Chameleon::EX",
+   "title": "the Chameleon",
+   "genre": "カモフラージュプログレ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.762"
+  },
+  {
+   "key": "K∀MUY::EX",
+   "title": "K∀MUY",
+   "genre": "シンフォニックセイバー2",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.739"
+  },
+  {
+   "key": "Prey::EX",
+   "title": "Prey",
+   "genre": "プレデターコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.440"
+  },
+  {
+   "key": "moon_child::EX",
+   "title": "moon_child",
+   "genre": "ポストロック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.447"
+  },
+  {
+   "key": "XROSS INFECTION::EX",
+   "title": "XROSS INFECTION",
+   "genre": "ボルテックスクロスオーバー",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.225"
+  },
+  {
+   "key": "Vinculum stellarum::EX",
+   "title": "Vinculum stellarum",
+   "genre": "アンセムトランス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.041"
+  },
+  {
+   "key": "Lachryma《Re:Queen'M》::EX",
+   "title": "Lachryma《Re:Queen'M》",
+   "genre": "エピックレクイエム",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.320"
+  },
+  {
+   "key": "限界食堂::EX",
+   "title": "限界食堂",
+   "genre": "オイパンク∞",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.183"
+  },
+  {
+   "key": "MADSPEED狂信道Ⓤ::EX",
+   "title": "MADSPEED狂信道Ⓤ",
+   "genre": "ギャラクティックマーチⓊ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.907"
+  },
+  {
+   "key": "Festum Duodecimum!::EX",
+   "title": "Festum Duodecimum!",
+   "genre": "クラシック12",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.067"
+  },
+  {
+   "key": "zeeros::EX",
+   "title": "zeeros",
+   "genre": "ジールコンチェルト",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.235"
+  },
+  {
+   "key": "西馬込交通曲::EX",
+   "title": "西馬込交通曲",
+   "genre": "パーカッシヴ3",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.026"
+  },
+  {
+   "key": "ΩVERSOUL::EX",
+   "title": "ΩVERSOUL",
+   "genre": "ハイテックレイヴ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.147"
+  },
+  {
+   "key": "シャムシールの舞Ⓤ::EX",
+   "title": "シャムシールの舞Ⓤ",
+   "genre": "バトルダンスⓊ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.620"
+  },
+  {
+   "key": "最小三倍完全数::EX",
+   "title": "最小三倍完全数",
+   "genre": "ピタゴラス的不完全性破壊衝動音律(ハンマーによる)",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.150"
+  },
+  {
+   "key": "Timepiece phase II::EX",
+   "title": "Timepiece phase II",
+   "genre": "プログレッシブロック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.731"
+  },
+  {
+   "key": "Last Twilight::EX",
+   "title": "Last Twilight",
+   "genre": "メカニカルアートコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.962"
+  },
+  {
+   "key": "雫Ⓤ::EX",
+   "title": "雫Ⓤ",
+   "genre": "ラメントⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.032"
+  },
+  {
+   "key": "ピアノ独奏無言歌 \"灰燼\"::EX",
+   "title": "ピアノ独奏無言歌 \"灰燼\"",
+   "genre": "スレノディ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.936"
+  },
+  {
+   "key": "彼岸花::EX",
+   "title": "彼岸花",
+   "genre": "デカダンブレイクス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.252"
+  },
+  {
+   "key": "virkatoの主題によるperson09風超絶技巧変奏曲::EX",
+   "title": "virkatoの主題によるperson09風超絶技巧変奏曲",
+   "genre": "トランセンデンタルバリエーション",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.053"
+  },
+  {
+   "key": "バッドエンド・シンドローム::EX",
+   "title": "バッドエンド・シンドローム",
+   "genre": "ピアノクロニクル",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.715"
+  },
+  {
+   "key": "世界の果てに約束の凱歌を -Advent-::EX",
+   "title": "世界の果てに約束の凱歌を -Advent-",
+   "genre": "ブレイヴセイバー",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.518"
+  },
+  {
+   "key": "世界の果てに約束の凱歌を::EX",
+   "title": "世界の果てに約束の凱歌を",
+   "genre": "ブレイヴファンファーレ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.056"
+  },
+  {
+   "key": "Bossa Gabba::EX",
+   "title": "Bossa Gabba",
+   "genre": "ボッサガバ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.167"
+  },
+  {
+   "key": "Triple Cross::EX",
+   "title": "Triple Cross",
+   "genre": "ミュージックゲームトラディショナル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.272"
+  },
+  {
+   "key": "鎬::EX",
+   "title": "鎬",
+   "genre": "ラップロック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.783"
+  },
+  {
+   "key": "ZETA～素数の世界と超越者～Ⓤ::EX",
+   "title": "ZETA～素数の世界と超越者～Ⓤ",
+   "genre": "IDMⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.357"
+  },
+  {
+   "key": "粋 -IKI-::EX",
+   "title": "粋 -IKI-",
+   "genre": "粋 -IKI-",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.091"
+  },
+  {
+   "key": "VersaⓊ::EX",
+   "title": "VersaⓊ",
+   "genre": "シュヴァルツァーⓊ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.578"
+  },
+  {
+   "key": "ちくわパフェだよ☆CKPⓊ::EX",
+   "title": "ちくわパフェだよ☆CKPⓊ",
+   "genre": "スイーツプログレッシヴⓊ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.496"
+  },
+  {
+   "key": "葬送のエウロパ::EX",
+   "title": "葬送のエウロパ",
+   "genre": "葬送のエウロパ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.005"
+  },
+  {
+   "key": "天泣::EX",
+   "title": "天泣",
+   "genre": "天泣",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.122"
+  },
+  {
+   "key": "明滅の果てに::EX",
+   "title": "明滅の果てに",
+   "genre": "明滅の果てに",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.564"
+  },
+  {
+   "key": "めうめうぺったんたん！！Ⓤ::EX",
+   "title": "めうめうぺったんたん！！Ⓤ",
+   "genre": "萌えおこし電波ソングⓊ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.623"
+  },
+  {
+   "key": "Candy Crime Toe Shoes::EX",
+   "title": "Candy Crime Toe Shoes",
+   "genre": "Candy Crime Toe Shoes",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.365"
+  },
+  {
+   "key": "Hades Doll::EX",
+   "title": "Hades Doll",
+   "genre": "Hades Doll",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.395"
+  },
+  {
+   "key": "ma plume::EX",
+   "title": "ma plume",
+   "genre": "ma plume",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.101"
+  },
+  {
+   "key": "Megalara Garuda::EX",
+   "title": "Megalara Garuda",
+   "genre": "Megalara Garuda",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.049"
+  },
+  {
+   "key": "pump up dA CORE::EX",
+   "title": "pump up dA CORE",
+   "genre": "pump up dA CORE",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.678"
+  },
+  {
+   "key": "Satan::EX",
+   "title": "Satan",
+   "genre": "Satan",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.350"
+  },
+  {
+   "key": "Unknown Region::EX",
+   "title": "Unknown Region",
+   "genre": "Unknown Region",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.120"
+  },
+  {
+   "key": "VOLAQUAS::EX",
+   "title": "VOLAQUAS",
+   "genre": "VOLAQUAS",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.379"
+  },
+  {
+   "key": "嵐の唄::EX",
+   "title": "嵐の唄",
+   "genre": "嵐の唄",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.114"
+  },
+  {
+   "key": "ホットドッグドカぐいレース!!!!::EX",
+   "title": "ホットドッグドカぐいレース!!!!",
+   "genre": "ホットドッグドカぐいレース!!!!",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.278"
+  },
+  {
+   "key": "真夜中のun thé noir::EX",
+   "title": "真夜中のun thé noir",
+   "genre": "真夜中のun thé noir",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.345"
+  },
+  {
+   "key": "竜を狩る者::EX",
+   "title": "竜を狩る者",
+   "genre": "竜を狩る者",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.542"
+  },
+  {
+   "key": "AVEL::EX",
+   "title": "AVEL",
+   "genre": "AVEL",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.032"
+  },
+  {
+   "key": "MAX KARAI::EX",
+   "title": "MAX KARAI",
+   "genre": "MAX KARAI",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.109"
+  },
+  {
+   "key": "No Border::EX",
+   "title": "No Border",
+   "genre": "No Border",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.315"
+  },
+  {
+   "key": "Step forward::EX",
+   "title": "Step forward",
+   "genre": "Step forward",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.192"
+  },
+  {
+   "key": "Red Mountain::EX",
+   "title": "Red Mountain",
+   "genre": "カウボーイ2",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "断罪のミメシス::EX",
+   "title": "断罪のミメシス",
+   "genre": "ジャッジメントシンフォニックスピードコア",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "Oort::EX",
+   "title": "Oort",
+   "genre": "セレスタル",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "RUINA::EX",
+   "title": "RUINA",
+   "genre": "ハードサイスピードコア",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "魍魎乱舞::EX",
+   "title": "魍魎乱舞",
+   "genre": "モノノケプログレッシヴ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "Fate No.23Ⓤ::EX",
+   "title": "Fate No.23Ⓤ",
+   "genre": "レヴェラチューンⓊ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "精霊都市リトラ・ミュネ::EX",
+   "title": "精霊都市リトラ・ミュネ",
+   "genre": "レジェンダリ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "悲しいね::EX",
+   "title": "悲しいね",
+   "genre": "オイパンク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.085"
+  },
+  {
+   "key": "Line Times::EX",
+   "title": "Line Times",
+   "genre": "クラシック8",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.073"
+  },
+  {
+   "key": "Hell? or Heaven?::EX",
+   "title": "Hell? or Heaven?",
+   "genre": "クラシック9",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.409"
+  },
+  {
+   "key": "Blue River::EX",
+   "title": "Blue River",
+   "genre": "カウボーイ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.067"
+  },
+  {
+   "key": "想い出をありがとう::EX",
+   "title": "想い出をありがとう",
+   "genre": "クラシック11",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.068"
+  },
+  {
+   "key": "GALAXY FOREST 11.6&12::EX",
+   "title": "GALAXY FOREST 11.6&12",
+   "genre": "スクリーン",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.533"
+  },
+  {
+   "key": "uən::EX",
+   "title": "uən",
+   "genre": "リナシタ",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.009"
+  }
+ ]
+}

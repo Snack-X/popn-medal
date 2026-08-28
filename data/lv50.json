@@ -1,0 +1,214 @@
+{
+ "level": 50,
+ "updated": "2026-08-19",
+ "songs": [
+  {
+   "key": "シュレーディンガーの猫::EX",
+   "title": "シュレーディンガーの猫",
+   "genre": "トイコンテンポラリー",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.505"
+  },
+  {
+   "key": "音楽::EX",
+   "title": "音楽",
+   "genre": "サイレント",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.986"
+  },
+  {
+   "key": "ピアノ協奏曲第1番 \"蠍火\"::EX",
+   "title": "ピアノ協奏曲第1番 \"蠍火\"",
+   "genre": "ダージュ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.559"
+  },
+  {
+   "key": "少年は空を辿る::EX",
+   "title": "少年は空を辿る",
+   "genre": "ムラクモ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.134"
+  },
+  {
+   "key": "生命の環を紡いで::EX",
+   "title": "生命の環を紡いで",
+   "genre": "エンジェリオン",
+   "type": "EX",
+   "diffType": "入門",
+   "diffValue": "-1.131"
+  },
+  {
+   "key": "L-an!ma::EX",
+   "title": "L-an!ma",
+   "genre": "イデア",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.633"
+  },
+  {
+   "key": "o†o::EX",
+   "title": "o†o",
+   "genre": "音",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.042"
+  },
+  {
+   "key": "НУМЛ::EX",
+   "title": "НУМЛ",
+   "genre": "オルガヌム",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.730"
+  },
+  {
+   "key": "Chaos:Q::EX",
+   "title": "Chaos:Q",
+   "genre": "ヌル",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.994"
+  },
+  {
+   "key": "辿る君を超えて::EX",
+   "title": "辿る君を超えて",
+   "genre": "ムラクモ2",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.255"
+  },
+  {
+   "key": "perditus†paradisusⓊ::EX",
+   "title": "perditus†paradisusⓊ",
+   "genre": "アンセムコアⓊ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.974"
+  },
+  {
+   "key": "Blue RiverⓊ::EX",
+   "title": "Blue RiverⓊ",
+   "genre": "カウボーイⓊ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.738"
+  },
+  {
+   "key": "真超深TIONⓊ::EX",
+   "title": "真超深TIONⓊ",
+   "genre": "コアダストビートⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.072"
+  },
+  {
+   "key": "BabeL 〜MODEL DD101～::EX",
+   "title": "BabeL 〜MODEL DD101～",
+   "genre": "スケールアウト -Rebuild-",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.092"
+  },
+  {
+   "key": "序Ⓤ::EX",
+   "title": "序Ⓤ",
+   "genre": "ふることⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.043"
+  },
+  {
+   "key": "Popperz Chronicle::EX",
+   "title": "Popperz Chronicle",
+   "genre": "マスターピース",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.270"
+  },
+  {
+   "key": "Popperz ChronicleⓊ::EX",
+   "title": "Popperz ChronicleⓊ",
+   "genre": "マスターピースⓊ",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.026"
+  },
+  {
+   "key": "25 o’clock the WORLD::EX",
+   "title": "25 o’clock the WORLD",
+   "genre": "ユグドラ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.704"
+  },
+  {
+   "key": "生命の焔纏いてⓊ::EX",
+   "title": "生命の焔纏いてⓊ",
+   "genre": "インボルクⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.154"
+  },
+  {
+   "key": "virkatoの主題によるperson09風超絶技巧変奏曲Ⓤ::EX",
+   "title": "virkatoの主題によるperson09風超絶技巧変奏曲Ⓤ",
+   "genre": "トランセンデンタルバリエーションⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.267"
+  },
+  {
+   "key": "ΔΟΓΜΑ::EX",
+   "title": "ΔΟΓΜΑ",
+   "genre": "リドル",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.649"
+  },
+  {
+   "key": "F/S::EX",
+   "title": "F/S",
+   "genre": "F/S",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.693"
+  },
+  {
+   "key": "ma plumeⓊ::EX",
+   "title": "ma plumeⓊ",
+   "genre": "ma plumeⓊ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.231"
+  },
+  {
+   "key": "Mecha Kawa Breaker!!::EX",
+   "title": "Mecha Kawa Breaker!!",
+   "genre": "Mecha Kawa Breaker!!",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.040"
+  },
+  {
+   "key": "Megalara GarudaⓊ::EX",
+   "title": "Megalara GarudaⓊ",
+   "genre": "Megalara GarudaⓊ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.422"
+  },
+  {
+   "key": "THX 4::EX",
+   "title": "THX 4",
+   "genre": "THX 4",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.722"
+  }
+ ]
+}

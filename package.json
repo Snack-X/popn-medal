@@ -1,0 +1,10 @@
+{
+  "name": "popn-medal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "serve": "npx serve ."
+  }
+}
