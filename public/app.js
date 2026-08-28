@@ -106,6 +106,16 @@ function nameHtml(song) {
   return `${name}${type}`;
 }
 
+// directed comparison by difficulty value; absent sorts last regardless of direction
+function diffCompare(a, b, dir) {
+  const av = a.diffValue === null ? null : parseFloat(a.diffValue);
+  const bv = b.diffValue === null ? null : parseFloat(b.diffValue);
+  if (av === null && bv === null) return 0;
+  if (av === null) return 1;
+  if (bv === null) return -1;
+  return (av - bv) * dir;
+}
+
 function sortedSongs() {
   const songs = state.level.songs.map((s, i) => ({ ...s, i }));
   const { col, dir } = state.sort;
@@ -114,18 +124,14 @@ function sortedSongs() {
   songs.sort((a, b) => {
     let cmp = 0;
     if (col === "name") {
-      cmp = displayName(a).localeCompare(displayName(b), "ja");
+      cmp = displayName(a).localeCompare(displayName(b), "ja") * dir;
     } else if (col === "diff") {
-      const av = a.diffValue === null ? null : parseFloat(a.diffValue);
-      const bv = b.diffValue === null ? null : parseFloat(b.diffValue);
-      if (av === null && bv === null) cmp = 0;
-      else if (av === null) return 1;   // absent always last
-      else if (bv === null) return -1;
-      else cmp = av - bv;
+      cmp = diffCompare(a, b, dir);
     } else if (col === "medal") {
-      cmp = (state.clears[a.key] ?? 0) - (state.clears[b.key] ?? 0);
+      cmp = ((state.clears[a.key] ?? 0) - (state.clears[b.key] ?? 0)) * dir
+        || diffCompare(a, b, dir);
     }
-    return cmp * dir || a.i - b.i;
+    return cmp || a.i - b.i;
   });
   return songs;
 }
