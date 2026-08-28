@@ -91,8 +91,77 @@ function renderHome(levels) {
   $modeToggle.hidden = true;
   $app.innerHTML = `<ul id="level-list">${levels
     .map((e) => `<li><a href="#/lv${e.level}">Lv${e.level} <span class="count">${e.count}曲</span></a></li>`)
-    .join("")}</ul>`;
+    .join("")}</ul>
+  <div id="data-tools">
+    <button id="export-btn">エクスポート</button>
+    <button id="import-btn">インポート</button>
+  </div>`;
 }
+
+// ---------- clear data import / export ----------
+
+const $dataBackdrop = document.getElementById("data-backdrop");
+const $dataTitle = document.getElementById("data-title");
+const $dataText = document.getElementById("data-text");
+const $dataCopy = document.getElementById("data-copy");
+const $dataApply = document.getElementById("data-apply");
+
+function openDataModal(mode) {
+  if (mode === "export") {
+    $dataTitle.textContent = "エクスポート";
+    $dataText.value = JSON.stringify(
+      { app: "popn-medal", exported: new Date().toISOString().slice(0, 10), clears: state.clears },
+      null,
+      1
+    );
+    $dataText.readOnly = true;
+  } else {
+    $dataTitle.textContent = "インポート";
+    $dataText.value = "";
+    $dataText.placeholder = "エクスポートしたJSONを貼り付けてください";
+    $dataText.readOnly = false;
+  }
+  $dataCopy.hidden = mode !== "export";
+  $dataApply.hidden = mode !== "import";
+  $dataBackdrop.hidden = false;
+}
+
+function closeDataModal() {
+  $dataBackdrop.hidden = true;
+}
+
+$dataCopy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText($dataText.value);
+  } catch {
+    $dataText.select(); // clipboard API unavailable: leave the text selected for manual copy
+    return;
+  }
+  $dataCopy.textContent = "コピーしました";
+  setTimeout(() => ($dataCopy.textContent = "コピー"), 1500);
+});
+
+$dataApply.addEventListener("click", () => {
+  try {
+    const parsed = JSON.parse($dataText.value);
+    const clears = parsed?.clears ?? parsed; // accept the export envelope or a bare clears object
+    const entries = Object.entries(clears ?? {}).filter(
+      ([key, medal]) => typeof key === "string" && Number.isInteger(medal) && medal >= 1 && medal <= 10
+    );
+    if (entries.length === 0) throw new Error("クリア状況が見つかりません");
+    if (!confirm(`${entries.length}件のクリア状況を読み込みます。現在のデータは上書きされます。`)) return;
+    state.clears = Object.fromEntries(entries);
+    saveClears();
+    closeDataModal();
+    alert(`${entries.length}件を読み込みました。`);
+  } catch (err) {
+    alert(`インポートに失敗しました: ${err.message}`);
+  }
+});
+
+$dataBackdrop.addEventListener("click", (ev) => {
+  if (ev.target === $dataBackdrop || ev.target.id === "data-close") closeDataModal();
+});
 
 // ---------- level page ----------
 
@@ -205,7 +274,13 @@ $app.addEventListener("click", (ev) => {
   }
 
   const btn = ev.target.closest(".medal-btn");
-  if (btn) openSheet(btn.dataset.key);
+  if (btn) {
+    openSheet(btn.dataset.key);
+    return;
+  }
+
+  if (ev.target.closest("#export-btn")) openDataModal("export");
+  else if (ev.target.closest("#import-btn")) openDataModal("import");
 });
 
 // ---------- medal picker ----------
