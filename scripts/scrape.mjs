@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const API_BASE = "https://popn.wiki/api/page?path=";
-const DATA_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "data");
+const DATA_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "public", "data");
 
 const levels = process.argv.slice(2).map(Number);
 if (levels.length === 0 || levels.some((n) => !Number.isInteger(n))) {
