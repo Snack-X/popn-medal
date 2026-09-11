@@ -1,6 +1,6 @@
 {
  "level": 47,
- "updated": "2026-08-20",
+ "updated": "2026-09-03",
  "songs": [
   {
    "key": "お江戸花吹雪 TEYAN-day MIX::EX",
@@ -1766,6 +1766,14 @@
    "key": "告げてみことや かのもとに::EX",
    "title": "告げてみことや かのもとに",
    "genre": "演説2",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "ハニートリック！！Ⓤ::EX",
+   "title": "ハニートリック！！Ⓤ",
+   "genre": "解明ヒロインⓊ",
    "type": "EX",
    "diffType": null,
    "diffValue": null

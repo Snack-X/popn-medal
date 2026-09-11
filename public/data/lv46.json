@@ -1,6 +1,6 @@
 {
  "level": 46,
- "updated": "2026-08-23",
+ "updated": "2026-09-10",
  "songs": [
   {
    "key": "どうなっちゃったって::EX",
@@ -2099,6 +2099,14 @@
    "diffValue": null
   },
   {
+   "key": "Crimson Eyes::EX",
+   "title": "Crimson Eyes",
+   "genre": "ヴィジュアル6",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "祭囃子::EX",
    "title": "祭囃子",
    "genre": "おてんばダンス",
@@ -2134,6 +2142,14 @@
    "key": "人妖絵巻其の一「狐」～ 紅楼ノ夢 ～Ⓤ::EX",
    "title": "人妖絵巻其の一「狐」～ 紅楼ノ夢 ～Ⓤ",
    "genre": "人妖絵巻1Ⓤ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "Arcanum ArcanorumⓊ::EX",
+   "title": "Arcanum ArcanorumⓊ",
+   "genre": "セクレタムマジカⓊ",
    "type": "EX",
    "diffType": null,
    "diffValue": null
