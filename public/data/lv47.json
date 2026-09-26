@@ -1,6 +1,6 @@
 {
  "level": 47,
- "updated": "2026-09-03",
+ "updated": "2026-09-24",
  "songs": [
   {
    "key": "お江戸花吹雪 TEYAN-day MIX::EX",
@@ -1443,6 +1443,14 @@
    "diffValue": "-0.963"
   },
   {
+   "key": "Head Scratcher::EX",
+   "title": "Head Scratcher",
+   "genre": "インテリジェントジャズ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.383"
+  },
+  {
    "key": "カタルシスの月Ⓤ::EX",
    "title": "カタルシスの月Ⓤ",
    "genre": "エモーショナルデュオⓊ",
@@ -1453,18 +1461,34 @@
   {
    "key": "オッタマゲッター::EX",
    "title": "オッタマゲッター",
-   "genre": "オッタマゲッター",
+   "genre": "オッタマトライバル",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.621"
   },
   {
+   "key": "unisonote::EX",
+   "title": "unisonote",
+   "genre": "クラシカルアートコア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.298"
+  },
+  {
    "key": "鴉::EX",
    "title": "鴉",
-   "genre": "鴉",
+   "genre": "クロスブリード",
    "type": "EX",
    "diffType": "弱",
    "diffValue": "-0.536"
+  },
+  {
+   "key": "Τέλος::EX",
+   "title": "Τέλος",
+   "genre": "幻想音樂2",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.875"
   },
   {
    "key": "キリステゴメンⓊ::EX",
@@ -1475,20 +1499,92 @@
    "diffValue": "+0.469"
   },
   {
+   "key": "ISERBROOK::EX",
+   "title": "ISERBROOK",
+   "genre": "ジャジーグルーヴ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.181"
+  },
+  {
+   "key": "Stylus::EX",
+   "title": "Stylus",
+   "genre": "スタイリッシュテクノ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.008"
+  },
+  {
+   "key": "Shout It Out::EX",
+   "title": "Shout It Out",
+   "genre": "スラッシュロア",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.687"
+  },
+  {
+   "key": "Bye Bye::EX",
+   "title": "Bye Bye",
+   "genre": "セツナ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.680"
+  },
+  {
+   "key": "Empty Backdoor::EX",
+   "title": "Empty Backdoor",
+   "genre": "ドーパミンハイテック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.800"
+  },
+  {
+   "key": "弾幕信仰::EX",
+   "title": "弾幕信仰",
+   "genre": "ハードオリエンタル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.243"
+  },
+  {
+   "key": "めうめうぺったんたん！！ (ZAQUVA Remix)::EX",
+   "title": "めうめうぺったんたん！！ (ZAQUVA Remix)",
+   "genre": "ハイパーアクティブヘルコア",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.918"
+  },
+  {
    "key": "情熱タンデムRUNAWAY::EX",
    "title": "情熱タンデムRUNAWAY",
-   "genre": "情熱タンデムRUNAWAY",
+   "genre": "爆走ユーロビート",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.190"
   },
   {
-   "key": "弾幕信仰::EX",
-   "title": "弾幕信仰",
-   "genre": "弾幕信仰",
+   "key": "LIMIT TOPPA REVOLUTION::EX",
+   "title": "LIMIT TOPPA REVOLUTION",
+   "genre": "ハピコアMAX",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.243"
+   "diffValue": "+0.097"
+  },
+  {
+   "key": "speedstar[02]::EX",
+   "title": "speedstar[02]",
+   "genre": "フューチャーフュージョン2",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.035"
+  },
+  {
+   "key": "ユメブキ::EX",
+   "title": "ユメブキ",
+   "genre": "ボルテナイズドドリームステップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.227"
   },
   {
    "key": "Treasure HoardⓊ::EX",
@@ -1499,14 +1595,6 @@
    "diffValue": "+0.434"
   },
   {
-   "key": "めうめうぺったんたん！！ (ZAQUVA Remix)::EX",
-   "title": "めうめうぺったんたん！！ (ZAQUVA Remix)",
-   "genre": "めうめうぺったんたん！！ (ZAQUVA Remix)",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.918"
-  },
-  {
    "key": "地方創生☆チクワクティクスⓊ::EX",
    "title": "地方創生☆チクワクティクスⓊ",
    "genre": "萌えおこしストラテジーⓊ",
@@ -1515,132 +1603,36 @@
    "diffValue": "+0.564"
   },
   {
-   "key": "ユメブキ::EX",
-   "title": "ユメブキ",
-   "genre": "ユメブキ",
+   "key": "UROBOROS OVERDIVE::EX",
+   "title": "UROBOROS OVERDIVE",
+   "genre": "リバースサイトランス",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.227"
-  },
-  {
-   "key": "Amulet of Enbarr::EX",
-   "title": "Amulet of Enbarr",
-   "genre": "Amulet of Enbarr",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.143"
-  },
-  {
-   "key": "Bye Bye::EX",
-   "title": "Bye Bye",
-   "genre": "Bye Bye",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.680"
-  },
-  {
-   "key": "Empty Backdoor::EX",
-   "title": "Empty Backdoor",
-   "genre": "Empty Backdoor",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.800"
+   "diffValue": "-0.050"
   },
   {
    "key": "fallen leaves -IIDX edition-::EX",
    "title": "fallen leaves -IIDX edition-",
-   "genre": "fallen leaves -IIDX edition-",
+   "genre": "ワールドエレクトロニカ",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.471"
   },
   {
-   "key": "Head Scratcher::EX",
-   "title": "Head Scratcher",
-   "genre": "Head Scratcher",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.383"
-  },
-  {
-   "key": "ISERBROOK::EX",
-   "title": "ISERBROOK",
-   "genre": "ISERBROOK",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.181"
-  },
-  {
-   "key": "Journey::EX",
-   "title": "Journey",
-   "genre": "Journey",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.970"
-  },
-  {
-   "key": "LIMIT TOPPA REVOLUTION::EX",
-   "title": "LIMIT TOPPA REVOLUTION",
-   "genre": "LIMIT TOPPA REVOLUTION",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.097"
-  },
-  {
-   "key": "Shout It Out::EX",
-   "title": "Shout It Out",
-   "genre": "Shout It Out",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.687"
-  },
-  {
-   "key": "speedstar[02]::EX",
-   "title": "speedstar[02]",
-   "genre": "speedstar[02]",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.035"
-  },
-  {
-   "key": "Stylus::EX",
-   "title": "Stylus",
-   "genre": "Stylus",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.008"
-  },
-  {
-   "key": "Τέλος::EX",
-   "title": "Τέλος",
-   "genre": "Τέλος",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.875"
-  },
-  {
    "key": "THE SAFARI - NEETs ver. -::EX",
    "title": "THE SAFARI - NEETs ver. -",
-   "genre": "THE SAFARI - NEETs ver. -",
+   "genre": "ワールドハウス BAND",
    "type": "EX",
    "diffType": "弱",
    "diffValue": "-0.709"
   },
   {
-   "key": "unisonote::EX",
-   "title": "unisonote",
-   "genre": "unisonote",
+   "key": "Journey::EX",
+   "title": "Journey",
+   "genre": "J-ロックΦNEXT",
    "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.298"
-  },
-  {
-   "key": "UROBOROS OVERDIVE::EX",
-   "title": "UROBOROS OVERDIVE",
-   "genre": "UROBOROS OVERDIVE",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.050"
+   "diffType": "強",
+   "diffValue": "+0.970"
   },
   {
    "key": "朱と碧のランページ::EX",
@@ -1795,6 +1787,14 @@
    "diffValue": null
   },
   {
+   "key": "TEKNO KEISER::EX",
+   "title": "TEKNO KEISER",
+   "genre": "デステクノ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "Sprite DigitalⓊ::EX",
    "title": "Sprite DigitalⓊ",
    "genre": "ドリーミードラムンⓊ",
@@ -1838,6 +1838,14 @@
    "key": "刃図羅::EX",
    "title": "刃図羅",
    "genre": "ラストアーツ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "HibikiⓊ::EX",
+   "title": "HibikiⓊ",
+   "genre": "リムピッドⓊ",
    "type": "EX",
    "diffType": null,
    "diffValue": null

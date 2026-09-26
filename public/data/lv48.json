@@ -1,6 +1,6 @@
 {
  "level": 48,
- "updated": "2026-08-27",
+ "updated": "2026-09-15",
  "songs": [
   {
    "key": "POP-STEP-UP::EX",
@@ -971,20 +971,20 @@
    "diffValue": "-0.865"
   },
   {
-   "key": "あまるがむ::EX",
-   "title": "あまるがむ",
-   "genre": "あまるがむ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.025"
-  },
-  {
    "key": "乙女繚乱 舞い咲き誇れⓊ::EX",
    "title": "乙女繚乱 舞い咲き誇れⓊ",
    "genre": "戦乙女ロックⓊ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.151"
+  },
+  {
+   "key": "Gabbalungang::EX",
+   "title": "Gabbalungang",
+   "genre": "ガムランガバ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.233"
   },
   {
    "key": "革命パッショネイトⓊ::EX",
@@ -995,60 +995,132 @@
    "diffValue": "+0.000"
   },
   {
-   "key": "少年A::EX",
-   "title": "少年A",
-   "genre": "少年A",
+   "key": "夜虹::EX",
+   "title": "夜虹",
+   "genre": "サーキュラーシンフォニカ",
    "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.235"
-  },
-  {
-   "key": "ただ、それだけの理由で::EX",
-   "title": "ただ、それだけの理由で",
-   "genre": "ただ、それだけの理由で",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.200"
-  },
-  {
-   "key": "遊戯大熊猫::EX",
-   "title": "遊戯大熊猫",
-   "genre": "遊戯大熊猫",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.589"
-  },
-  {
-   "key": "ちくわパフェだよ☆CKP (Yvya Remix)::EX",
-   "title": "ちくわパフェだよ☆CKP (Yvya Remix)",
-   "genre": "ちくわパフェだよ☆CKP (Yvya Remix)",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.121"
+   "diffType": "弱",
+   "diffValue": "-0.682"
   },
   {
    "key": "灰の羽搏::EX",
    "title": "灰の羽搏",
-   "genre": "灰の羽搏",
+   "genre": "サディスティックブレイクコア",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.478"
   },
   {
-   "key": "閉塞的フレーション::EX",
-   "title": "閉塞的フレーション",
-   "genre": "閉塞的フレーション",
+   "key": "ちくわパフェだよ☆CKP (Yvya Remix)::EX",
+   "title": "ちくわパフェだよ☆CKP (Yvya Remix)",
+   "genre": "スイーツプログレメタル",
    "type": "EX",
-   "diffType": "逆詐称",
-   "diffValue": "-1.056"
+   "diffType": "中",
+   "diffValue": "+0.121"
+  },
+  {
+   "key": "輪廻の鴉::EX",
+   "title": "輪廻の鴉",
+   "genre": "スピリチュアルコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.406"
+  },
+  {
+   "key": "Indigo Nocturne::EX",
+   "title": "Indigo Nocturne",
+   "genre": "スムースコンテンポラリー",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.406"
+  },
+  {
+   "key": "The Metalist::EX",
+   "title": "The Metalist",
+   "genre": "スラッシュメタル",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.463"
+  },
+  {
+   "key": "Dragon Blade -The Arrange-::EX",
+   "title": "Dragon Blade -The Arrange-",
+   "genre": "スレイヤーメタル",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.575"
+  },
+  {
+   "key": "Hexer::EX",
+   "title": "Hexer",
+   "genre": "ソーサリーメタル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.238"
   },
   {
    "key": "満漢全席火花ノ舞::EX",
    "title": "満漢全席火花ノ舞",
-   "genre": "満漢全席火花ノ舞",
+   "genre": "チャイニーズラッシュ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.091"
+  },
+  {
+   "key": "TYPHØN::EX",
+   "title": "TYPHØN",
+   "genre": "テンペストコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.607"
+  },
+  {
+   "key": "encounter::EX",
+   "title": "encounter",
+   "genre": "ドラムンベース",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.063"
+  },
+  {
+   "key": "遊戯大熊猫::EX",
+   "title": "遊戯大熊猫",
+   "genre": "パンダフュージョン",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.589"
+  },
+  {
+   "key": "あまるがむ::EX",
+   "title": "あまるがむ",
+   "genre": "パーティーフュージョン",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.025"
+  },
+  {
+   "key": "狼弦暴威::EX",
+   "title": "狼弦暴威",
+   "genre": "ヒップロック8",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.221"
+  },
+  {
+   "key": "少年A::EX",
+   "title": "少年A",
+   "genre": "ポストルネッサンス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.235"
+  },
+  {
+   "key": "Knockin' on Red Button::EX",
+   "title": "Knockin' on Red Button",
+   "genre": "ポップンポップ3",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.306"
   },
   {
    "key": "ホーンテッド★メイドランチⓊ::EX",
@@ -1059,12 +1131,20 @@
    "diffValue": "+0.687"
   },
   {
-   "key": "夜虹::EX",
-   "title": "夜虹",
-   "genre": "夜虹",
+   "key": "SOLID STATE SQUAD -RISEN RELIC REMIX-::EX",
+   "title": "SOLID STATE SQUAD -RISEN RELIC REMIX-",
+   "genre": "ライフストリーム",
    "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.682"
+   "diffType": "強",
+   "diffValue": "+0.605"
+  },
+  {
+   "key": "Jazz is Rad::EX",
+   "title": "Jazz is Rad",
+   "genre": "ラジカルクラブジャズ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.299"
   },
   {
    "key": "左脳スパークⓊ::EX",
@@ -1083,20 +1163,20 @@
    "diffValue": "+0.523"
   },
   {
-   "key": "輪廻の鴉::EX",
-   "title": "輪廻の鴉",
-   "genre": "輪廻の鴉",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.406"
-  },
-  {
-   "key": "狼弦暴威::EX",
-   "title": "狼弦暴威",
-   "genre": "狼弦暴威",
+   "key": "ただ、それだけの理由で::EX",
+   "title": "ただ、それだけの理由で",
+   "genre": "レゾン",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.221"
+   "diffValue": "-0.200"
+  },
+  {
+   "key": "閉塞的フレーション::EX",
+   "title": "閉塞的フレーション",
+   "genre": "ロック",
+   "type": "EX",
+   "diffType": "逆詐称",
+   "diffValue": "-1.056"
   },
   {
    "key": "Battle Against a True Hero/本物のヒーローとの戦い::EX",
@@ -1107,62 +1187,6 @@
    "diffValue": "-0.080"
   },
   {
-   "key": "Dragon Blade -The Arrange-::EX",
-   "title": "Dragon Blade -The Arrange-",
-   "genre": "Dragon Blade -The Arrange-",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.575"
-  },
-  {
-   "key": "encounter::EX",
-   "title": "encounter",
-   "genre": "encounter",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.063"
-  },
-  {
-   "key": "Gabbalungang::EX",
-   "title": "Gabbalungang",
-   "genre": "Gabbalungang",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.233"
-  },
-  {
-   "key": "Hexer::EX",
-   "title": "Hexer",
-   "genre": "Hexer",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.238"
-  },
-  {
-   "key": "Indigo Nocturne::EX",
-   "title": "Indigo Nocturne",
-   "genre": "Indigo Nocturne",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.406"
-  },
-  {
-   "key": "Jazz is Rad::EX",
-   "title": "Jazz is Rad",
-   "genre": "Jazz is Rad",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.299"
-  },
-  {
-   "key": "Knockin' on Red Button::EX",
-   "title": "Knockin' on Red Button",
-   "genre": "Knockin' on Red Button",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.306"
-  },
-  {
    "key": "MEGALOVANIA::EX",
    "title": "MEGALOVANIA",
    "genre": "MEGALOVANIA",
@@ -1171,33 +1195,9 @@
    "diffValue": "+0.056"
   },
   {
-   "key": "SOLID STATE SQUAD -RISEN RELIC REMIX-::EX",
-   "title": "SOLID STATE SQUAD -RISEN RELIC REMIX-",
-   "genre": "SOLID STATE SQUAD -RISEN RELIC REMIX-",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.605"
-  },
-  {
-   "key": "The Metalist::EX",
-   "title": "The Metalist",
-   "genre": "The Metalist",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.463"
-  },
-  {
-   "key": "TYPHØN::EX",
-   "title": "TYPHØN",
-   "genre": "TYPHØN",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.607"
-  },
-  {
    "key": "Xジェネの逆襲::EX",
    "title": "Xジェネの逆襲",
-   "genre": "Xジェネの逆襲",
+   "genre": "Xハードコア",
    "type": "EX",
    "diffType": "弱",
    "diffValue": "-0.932"

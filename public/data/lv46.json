@@ -1,6 +1,6 @@
 {
  "level": 46,
- "updated": "2026-09-10",
+ "updated": "2026-09-24",
  "songs": [
   {
    "key": "どうなっちゃったって::EX",
@@ -1643,36 +1643,52 @@
    "diffValue": "-1.100"
   },
   {
-   "key": "グランデーロの守り::EX",
-   "title": "グランデーロの守り",
-   "genre": "グランデーロの守り",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.410"
-  },
-  {
-   "key": "黒猫と珈琲::EX",
-   "title": "黒猫と珈琲",
-   "genre": "黒猫と珈琲",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.409"
-  },
-  {
-   "key": "恋とメロンとキューピット::EX",
-   "title": "恋とメロンとキューピット",
-   "genre": "恋とメロンとキューピット",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.892"
-  },
-  {
    "key": "ココロコースター::EX",
    "title": "ココロコースター",
-   "genre": "ココロコースター",
+   "genre": "アミューズメントポップ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.251"
+  },
+  {
+   "key": "不可説不可説転::EX",
+   "title": "不可説不可説転",
+   "genre": "アンカウンタブル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.084"
+  },
+  {
+   "key": "リナリア::EX",
+   "title": "リナリア",
+   "genre": "ガールズマインドポップ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.696"
+  },
+  {
+   "key": "斑咲花::EX",
+   "title": "斑咲花",
+   "genre": "ガールズヴィジュアル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.251"
+  },
+  {
+   "key": "Pure Rude::EX",
+   "title": "Pure Rude",
+   "genre": "キャンディレイヴランド",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.611"
+  },
+  {
+   "key": "001 -どうしんのかいろ-::EX",
+   "title": "001 -どうしんのかいろ-",
+   "genre": "ケミカルクラッシュ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.171"
   },
   {
    "key": "残酷な天使のテーゼⓊ::EX",
@@ -1683,12 +1699,36 @@
    "diffValue": "-0.222"
   },
   {
-   "key": "残像ニ繋ガレタ追憶ノHIDEAWAY::EX",
-   "title": "残像ニ繋ガレタ追憶ノHIDEAWAY",
-   "genre": "残像ニ繋ガレタ追憶ノHIDEAWAY",
+   "key": "東京メモリー::EX",
+   "title": "東京メモリー",
+   "genre": "シティーウォークトラップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.216"
+  },
+  {
+   "key": "グランデーロの守り::EX",
+   "title": "グランデーロの守り",
+   "genre": "シャーマンダンス",
    "type": "EX",
    "diffType": "強",
-   "diffValue": "+0.570"
+   "diffValue": "+0.410"
+  },
+  {
+   "key": "MA・TSU・RI::EX",
+   "title": "MA・TSU・RI",
+   "genre": "ジャパネスク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.167"
+  },
+  {
+   "key": "黒猫と珈琲::EX",
+   "title": "黒猫と珈琲",
+   "genre": "三味線ステップ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.409"
   },
   {
    "key": "チョコレートスマイルⓊ::EX",
@@ -1699,20 +1739,68 @@
    "diffValue": "-0.465"
   },
   {
+   "key": "Liar×Girl::EX",
+   "title": "Liar×Girl",
+   "genre": "スタイリッシュフェイカー",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.400"
+  },
+  {
    "key": "蒼氷のフラグメント::EX",
    "title": "蒼氷のフラグメント",
-   "genre": "蒼氷のフラグメント",
+   "genre": "スノーウィーノクターン",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.065"
   },
   {
-   "key": "東京メモリー::EX",
-   "title": "東京メモリー",
-   "genre": "東京メモリー",
+   "key": "HAGURUMA::EX",
+   "title": "HAGURUMA",
+   "genre": "スピニングビーツ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.216"
+   "diffValue": "-0.176"
+  },
+  {
+   "key": "ホムンクルスレシピ::EX",
+   "title": "ホムンクルスレシピ",
+   "genre": "ダークネスアルケミー",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.098"
+  },
+  {
+   "key": "Lovin' You::EX",
+   "title": "Lovin' You",
+   "genre": "ちゅきちゅきテクノポップ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.420"
+  },
+  {
+   "key": "High Speed Junkie!::EX",
+   "title": "High Speed Junkie!",
+   "genre": "デッドヒートレイヴ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.389"
+  },
+  {
+   "key": "Engraved on my heart ft. 小林マナ::EX",
+   "title": "Engraved on my heart ft. 小林マナ",
+   "genre": "デライトフルデジポップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.140"
+  },
+  {
+   "key": "Megalara GarudaⓊ::H",
+   "title": "Megalara GarudaⓊ",
+   "genre": "ドラムステップⓊ",
+   "type": "H",
+   "diffType": "弱",
+   "diffValue": "-0.537"
   },
   {
    "key": "ドーナツホールⓊ::EX",
@@ -1723,6 +1811,22 @@
    "diffValue": "+0.166"
   },
   {
+   "key": "Candy Crime Toe Shoes::H",
+   "title": "Candy Crime Toe Shoes",
+   "genre": "ナイトメアプリマ",
+   "type": "H",
+   "diffType": "強",
+   "diffValue": "+0.490"
+  },
+  {
+   "key": "TURBO BOOSTER::EX",
+   "title": "TURBO BOOSTER",
+   "genre": "ネオデジタルロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.240"
+  },
+  {
    "key": "脳漿炸裂ガールⓊ::EX",
    "title": "脳漿炸裂ガールⓊ",
    "genre": "脳漿炸裂ガールⓊ",
@@ -1731,52 +1835,60 @@
    "diffValue": "-0.353"
   },
   {
+   "key": "mathematical good-bye::EX",
+   "title": "mathematical good-bye",
+   "genre": "ハードコア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.242"
+  },
+  {
+   "key": "Sword of Vengeance::EX",
+   "title": "Sword of Vengeance",
+   "genre": "ハイスピードテックコア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.247"
+  },
+  {
+   "key": "残像ニ繋ガレタ追憶ノHIDEAWAY::EX",
+   "title": "残像ニ繋ガレタ追憶ノHIDEAWAY",
+   "genre": "ハイパーデジロック",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.570"
+  },
+  {
+   "key": "TAKE YOU AWAY::EX",
+   "title": "TAKE YOU AWAY",
+   "genre": "ビヨンドロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.278"
+  },
+  {
+   "key": "REFLEXES MANIPULATION::EX",
+   "title": "REFLEXES MANIPULATION",
+   "genre": "フュージョン",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.072"
+  },
+  {
+   "key": "恋とメロンとキューピット::EX",
+   "title": "恋とメロンとキューピット",
+   "genre": "メロメロユーロ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.892"
+  },
+  {
    "key": "ノープラン・デイズ::EX",
    "title": "ノープラン・デイズ",
-   "genre": "ノープラン・デイズ",
+   "genre": "モーマンタイレイバーズ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.322"
-  },
-  {
-   "key": "パーフェクトイーター::EX",
-   "title": "パーフェクトイーター",
-   "genre": "パーフェクトイーター",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.580"
-  },
-  {
-   "key": "不可説不可説転::EX",
-   "title": "不可説不可説転",
-   "genre": "不可説不可説転",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.084"
-  },
-  {
-   "key": "ホムンクルスレシピ::EX",
-   "title": "ホムンクルスレシピ",
-   "genre": "ホムンクルスレシピ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.098"
-  },
-  {
-   "key": "無意識のフィロソフィア::EX",
-   "title": "無意識のフィロソフィア",
-   "genre": "無意識のフィロソフィア",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.182"
-  },
-  {
-   "key": "斑咲花::EX",
-   "title": "斑咲花",
-   "genre": "斑咲花",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.251"
   },
   {
    "key": "勇猛無比::EX",
@@ -1789,138 +1901,18 @@
   {
    "key": "ラブケミ::EX",
    "title": "ラブケミ",
-   "genre": "ラブケミ",
+   "genre": "ラブケミストリー",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.205"
   },
   {
-   "key": "リナリア::EX",
-   "title": "リナリア",
-   "genre": "リナリア",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.696"
-  },
-  {
-   "key": "001 -どうしんのかいろ-::EX",
-   "title": "001 -どうしんのかいろ-",
-   "genre": "001 -どうしんのかいろ-",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.171"
-  },
-  {
-   "key": "Candy Crime Toe Shoes::H",
-   "title": "Candy Crime Toe Shoes",
-   "genre": "Candy Crime Toe Shoes",
-   "type": "H",
-   "diffType": "強",
-   "diffValue": "+0.490"
-  },
-  {
-   "key": "Engraved on my heart ft. 小林マナ::EX",
-   "title": "Engraved on my heart ft. 小林マナ",
-   "genre": "Engraved on my heart ft. 小林マナ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.140"
-  },
-  {
-   "key": "HAGURUMA::EX",
-   "title": "HAGURUMA",
-   "genre": "HAGURUMA",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.176"
-  },
-  {
-   "key": "High Speed Junkie!::EX",
-   "title": "High Speed Junkie!",
-   "genre": "High Speed Junkie!",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.389"
-  },
-  {
-   "key": "Liar×Girl::EX",
-   "title": "Liar×Girl",
-   "genre": "Liar×Girl",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.400"
-  },
-  {
-   "key": "Lovin' You::EX",
-   "title": "Lovin' You",
-   "genre": "Lovin' You",
+   "key": "パーフェクトイーター::EX",
+   "title": "パーフェクトイーター",
+   "genre": "ロック",
    "type": "EX",
    "diffType": "弱",
-   "diffValue": "-0.420"
-  },
-  {
-   "key": "mathematical good-bye::EX",
-   "title": "mathematical good-bye",
-   "genre": "mathematical good-bye",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.242"
-  },
-  {
-   "key": "MA・TSU・RI::EX",
-   "title": "MA・TSU・RI",
-   "genre": "MA・TSU・RI",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.167"
-  },
-  {
-   "key": "Megalara GarudaⓊ::H",
-   "title": "Megalara GarudaⓊ",
-   "genre": "Megalara GarudaⓊ",
-   "type": "H",
-   "diffType": "弱",
-   "diffValue": "-0.537"
-  },
-  {
-   "key": "Pure Rude::EX",
-   "title": "Pure Rude",
-   "genre": "Pure Rude",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.611"
-  },
-  {
-   "key": "REFLEXES MANIPULATION::EX",
-   "title": "REFLEXES MANIPULATION",
-   "genre": "REFLEXES MANIPULATION",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.072"
-  },
-  {
-   "key": "Sword of Vengeance::EX",
-   "title": "Sword of Vengeance",
-   "genre": "Sword of Vengeance",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.247"
-  },
-  {
-   "key": "TAKE YOU AWAY::EX",
-   "title": "TAKE YOU AWAY",
-   "genre": "TAKE YOU AWAY",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.278"
-  },
-  {
-   "key": "TURBO BOOSTER::EX",
-   "title": "TURBO BOOSTER",
-   "genre": "TURBO BOOSTER",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.240"
+   "diffValue": "-0.580"
   },
   {
    "key": "あるビー！ feat.ころねぽち::EX",
@@ -2118,6 +2110,14 @@
    "key": "華麗なる！音戯探偵ひなビタ♫::EX",
    "title": "華麗なる！音戯探偵ひなビタ♫",
    "genre": "オトギタンテイ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "夏色のセーブデータⓊ::EX",
+   "title": "夏色のセーブデータⓊ",
+   "genre": "オモイデチップチューンⓊ",
    "type": "EX",
    "diffType": null,
    "diffValue": null

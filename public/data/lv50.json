@@ -1,6 +1,6 @@
 {
  "level": 50,
- "updated": "2026-08-19",
+ "updated": "2026-09-15",
  "songs": [
   {
    "key": "シュレーディンガーの猫::EX",
@@ -171,25 +171,25 @@
    "diffValue": "-0.649"
   },
   {
-   "key": "F/S::EX",
-   "title": "F/S",
-   "genre": "F/S",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.693"
-  },
-  {
    "key": "ma plumeⓊ::EX",
    "title": "ma plumeⓊ",
-   "genre": "ma plumeⓊ",
+   "genre": "アンジェリークⓊ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.231"
   },
   {
+   "key": "F/S::EX",
+   "title": "F/S",
+   "genre": "エウレカ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.693"
+  },
+  {
    "key": "Mecha Kawa Breaker!!::EX",
    "title": "Mecha Kawa Breaker!!",
-   "genre": "Mecha Kawa Breaker!!",
+   "genre": "カワイイブレイクコア",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.040"
@@ -197,7 +197,7 @@
   {
    "key": "Megalara GarudaⓊ::EX",
    "title": "Megalara GarudaⓊ",
-   "genre": "Megalara GarudaⓊ",
+   "genre": "ドラムステップⓊ",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.422"

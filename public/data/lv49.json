@@ -1,6 +1,6 @@
 {
  "level": 49,
- "updated": "2026-08-27",
+ "updated": "2026-09-16",
  "songs": [
   {
    "key": "I'm on Fire::EX",
@@ -499,12 +499,36 @@
    "diffValue": "+0.357"
   },
   {
-   "key": "粋 -IKI-::EX",
-   "title": "粋 -IKI-",
-   "genre": "粋 -IKI-",
+   "key": "Unknown Region::EX",
+   "title": "Unknown Region",
+   "genre": "アラビアンプログレ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.091"
+   "diffValue": "+0.120"
+  },
+  {
+   "key": "ma plume::EX",
+   "title": "ma plume",
+   "genre": "アンジェリーク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.101"
+  },
+  {
+   "key": "Hades Doll::EX",
+   "title": "Hades Doll",
+   "genre": "エンチャントバロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.395"
+  },
+  {
+   "key": "VOLAQUAS::EX",
+   "title": "VOLAQUAS",
+   "genre": "エンピリアルハイドロアートコア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.379"
   },
   {
    "key": "VersaⓊ::EX",
@@ -515,6 +539,14 @@
    "diffValue": "-0.578"
   },
   {
+   "key": "葬送のエウロパ::EX",
+   "title": "葬送のエウロパ",
+   "genre": "重奏戦記",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.005"
+  },
+  {
    "key": "ちくわパフェだよ☆CKPⓊ::EX",
    "title": "ちくわパフェだよ☆CKPⓊ",
    "genre": "スイーツプログレッシヴⓊ",
@@ -523,28 +555,44 @@
    "diffValue": "+0.496"
   },
   {
-   "key": "葬送のエウロパ::EX",
-   "title": "葬送のエウロパ",
-   "genre": "葬送のエウロパ",
+   "key": "Megalara Garuda::EX",
+   "title": "Megalara Garuda",
+   "genre": "ドラムステップ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.005"
+   "diffValue": "-0.049"
+  },
+  {
+   "key": "Candy Crime Toe Shoes::EX",
+   "title": "Candy Crime Toe Shoes",
+   "genre": "ナイトメアプリマ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.365"
   },
   {
    "key": "天泣::EX",
    "title": "天泣",
-   "genre": "天泣",
+   "genre": "プログレッシブ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.122"
   },
   {
-   "key": "明滅の果てに::EX",
-   "title": "明滅の果てに",
-   "genre": "明滅の果てに",
+   "key": "Satan::EX",
+   "title": "Satan",
+   "genre": "ヘルメタル",
    "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.564"
+   "diffType": "中",
+   "diffValue": "-0.350"
+  },
+  {
+   "key": "pump up dA CORE::EX",
+   "title": "pump up dA CORE",
+   "genre": "マッスルガバ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.678"
   },
   {
    "key": "めうめうぺったんたん！！Ⓤ::EX",
@@ -555,68 +603,20 @@
    "diffValue": "+0.623"
   },
   {
-   "key": "Candy Crime Toe Shoes::EX",
-   "title": "Candy Crime Toe Shoes",
-   "genre": "Candy Crime Toe Shoes",
+   "key": "粋 -IKI-::EX",
+   "title": "粋 -IKI-",
+   "genre": "ヤマトスピリット",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.365"
+   "diffValue": "-0.091"
   },
   {
-   "key": "Hades Doll::EX",
-   "title": "Hades Doll",
-   "genre": "Hades Doll",
+   "key": "明滅の果てに::EX",
+   "title": "明滅の果てに",
+   "genre": "リベリオンメタル",
    "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.395"
-  },
-  {
-   "key": "ma plume::EX",
-   "title": "ma plume",
-   "genre": "ma plume",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.101"
-  },
-  {
-   "key": "Megalara Garuda::EX",
-   "title": "Megalara Garuda",
-   "genre": "Megalara Garuda",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.049"
-  },
-  {
-   "key": "pump up dA CORE::EX",
-   "title": "pump up dA CORE",
-   "genre": "pump up dA CORE",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.678"
-  },
-  {
-   "key": "Satan::EX",
-   "title": "Satan",
-   "genre": "Satan",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.350"
-  },
-  {
-   "key": "Unknown Region::EX",
-   "title": "Unknown Region",
-   "genre": "Unknown Region",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.120"
-  },
-  {
-   "key": "VOLAQUAS::EX",
-   "title": "VOLAQUAS",
-   "genre": "VOLAQUAS",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.379"
+   "diffType": "弱",
+   "diffValue": "-0.564"
   },
   {
    "key": "嵐の唄::EX",

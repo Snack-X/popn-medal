@@ -1,6 +1,6 @@
 {
  "level": 45,
- "updated": "2026-08-27",
+ "updated": "2026-09-15",
  "songs": [
   {
    "key": "Bubble Bagpipe Hour::EX",
@@ -1411,28 +1411,60 @@
    "diffValue": "-0.035"
   },
   {
-   "key": "アモ::EX",
-   "title": "アモ",
-   "genre": "アモ",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.400"
-  },
-  {
-   "key": "オーバー::EX",
-   "title": "オーバー",
-   "genre": "オーバー",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.595"
-  },
-  {
-   "key": "恋するMonstro::EX",
-   "title": "恋するMonstro",
-   "genre": "恋するMonstro",
+   "key": "脳ミソ de 向上::EX",
+   "title": "脳ミソ de 向上",
+   "genre": "アドレナリンパンク",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.171"
+   "diffValue": "+0.222"
+  },
+  {
+   "key": "what I wish::EX",
+   "title": "what I wish",
+   "genre": "インディーズヒップパンク",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.242"
+  },
+  {
+   "key": "F/S::H",
+   "title": "F/S",
+   "genre": "エウレカ",
+   "type": "H",
+   "diffType": "強",
+   "diffValue": "+0.745"
+  },
+  {
+   "key": "ダイバージェンス::EX",
+   "title": "ダイバージェンス",
+   "genre": "オーバーキャスト",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.338"
+  },
+  {
+   "key": "MOVE! (We Keep It Movin')::EX",
+   "title": "MOVE! (We Keep It Movin')",
+   "genre": "オービタリックエレクトリックミュージック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.882"
+  },
+  {
+   "key": "SUPER HEROINE!!::EX",
+   "title": "SUPER HEROINE!!",
+   "genre": "幻想フルオン",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.085"
+  },
+  {
+   "key": "Redemption Tears::EX",
+   "title": "Redemption Tears",
+   "genre": "ゴシックヴィジュアル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.242"
   },
   {
    "key": "ちくわパフェだよ☆CKPⓊ::H",
@@ -1443,36 +1475,92 @@
    "diffValue": "-0.232"
   },
   {
-   "key": "ダイバージェンス::EX",
-   "title": "ダイバージェンス",
-   "genre": "ダイバージェンス",
+   "key": "pastel@sweets labo(*'v'*)::EX",
+   "title": "pastel@sweets labo(*'v'*)",
+   "genre": "スカイパティスリー",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.937"
+  },
+  {
+   "key": "Caldwell 99::EX",
+   "title": "Caldwell 99",
+   "genre": "スターリーベースハウス",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.338"
+   "diffValue": "-0.063"
+  },
+  {
+   "key": "Awakening Wings::EX",
+   "title": "Awakening Wings",
+   "genre": "超覚醒ロック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.463"
+  },
+  {
+   "key": "アモ::EX",
+   "title": "アモ",
+   "genre": "チリーステップ",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.400"
+  },
+  {
+   "key": "オーバー::EX",
+   "title": "オーバー",
+   "genre": "ドラムンレミニス",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.595"
   },
   {
    "key": "にゃんのパレードマーチ♪::EX",
    "title": "にゃんのパレードマーチ♪",
-   "genre": "にゃんのパレードマーチ♪",
+   "genre": "にゃんにゃんマーチ",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.467"
   },
   {
-   "key": "脳ミソ de 向上::EX",
-   "title": "脳ミソ de 向上",
-   "genre": "脳ミソ de 向上",
+   "key": "The Escape::EX",
+   "title": "The Escape",
+   "genre": "ハードヴィジュアル",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.222"
+   "diffValue": "-0.116"
   },
   {
-   "key": "悪夢♡ショコラティエ::EX",
-   "title": "悪夢♡ショコラティエ",
-   "genre": "悪夢♡ショコラティエ",
+   "key": "Keep the Faith::EX",
+   "title": "Keep the Faith",
+   "genre": "バーニングロック",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.675"
+  },
+  {
+   "key": "謎情の雫 ft. Kanae Asaba::EX",
+   "title": "謎情の雫 ft. Kanae Asaba",
+   "genre": "ハイパーミステリーポップ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.235"
+   "diffValue": "-0.189"
+  },
+  {
+   "key": "Crazy Shuffle::EX",
+   "title": "Crazy Shuffle",
+   "genre": "フューチャーハウス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.133"
+  },
+  {
+   "key": "螺旋::EX",
+   "title": "螺旋",
+   "genre": "ボーイズロックスタイル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.259"
   },
   {
    "key": "マトリョシカⓊ::EX",
@@ -1483,76 +1571,36 @@
    "diffValue": "+0.141"
   },
   {
-   "key": "謎情の雫 ft. Kanae Asaba::EX",
-   "title": "謎情の雫 ft. Kanae Asaba",
-   "genre": "謎情の雫 ft. Kanae Asaba",
+   "key": "悪夢♡ショコラティエ::EX",
+   "title": "悪夢♡ショコラティエ",
+   "genre": "メルティーデジロック",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.189"
+   "diffValue": "-0.235"
   },
   {
-   "key": "螺旋::EX",
-   "title": "螺旋",
-   "genre": "螺旋",
+   "key": "恋するMonstro::EX",
+   "title": "恋するMonstro",
+   "genre": "ラブリーサンバ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.259"
-  },
-  {
-   "key": "Airplane::EX",
-   "title": "Airplane",
-   "genre": "Airplane",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.957"
-  },
-  {
-   "key": "Awakening Wings::EX",
-   "title": "Awakening Wings",
-   "genre": "Awakening Wings",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.463"
-  },
-  {
-   "key": "Caldwell 99::EX",
-   "title": "Caldwell 99",
-   "genre": "Caldwell 99",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.063"
-  },
-  {
-   "key": "Crazy Shuffle::EX",
-   "title": "Crazy Shuffle",
-   "genre": "Crazy Shuffle",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.133"
-  },
-  {
-   "key": "F/S::H",
-   "title": "F/S",
-   "genre": "F/S",
-   "type": "H",
-   "diffType": "強",
-   "diffValue": "+0.745"
+   "diffValue": "+0.171"
   },
   {
    "key": "Hibiki::EX",
    "title": "Hibiki",
-   "genre": "Hibiki",
+   "genre": "リムピッド",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.733"
   },
   {
-   "key": "Keep the Faith::EX",
-   "title": "Keep the Faith",
-   "genre": "Keep the Faith",
+   "key": "Airplane::EX",
+   "title": "Airplane",
+   "genre": "ワールドオルタナティブ",
    "type": "EX",
    "diffType": "弱",
-   "diffValue": "-0.675"
+   "diffValue": "-0.957"
   },
   {
    "key": "luckⓊ::EX",
@@ -1561,54 +1609,6 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.286"
-  },
-  {
-   "key": "MOVE! (We Keep It Movin')::EX",
-   "title": "MOVE! (We Keep It Movin')",
-   "genre": "MOVE! (We Keep It Movin')",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.882"
-  },
-  {
-   "key": "pastel@sweets labo(*'v'*)::EX",
-   "title": "pastel@sweets labo(*'v'*)",
-   "genre": "pastel@sweets labo(*'v'*)",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.937"
-  },
-  {
-   "key": "Redemption Tears::EX",
-   "title": "Redemption Tears",
-   "genre": "Redemption Tears",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.242"
-  },
-  {
-   "key": "SUPER HEROINE!!::EX",
-   "title": "SUPER HEROINE!!",
-   "genre": "SUPER HEROINE!!",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.085"
-  },
-  {
-   "key": "The Escape::EX",
-   "title": "The Escape",
-   "genre": "The Escape",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.116"
-  },
-  {
-   "key": "what I wish::EX",
-   "title": "what I wish",
-   "genre": "what I wish",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.242"
   },
   {
    "key": "アイスクリームマジック::EX",

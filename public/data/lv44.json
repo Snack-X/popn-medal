@@ -1,6 +1,6 @@
 {
  "level": 44,
- "updated": "2026-08-27",
+ "updated": "2026-09-15",
  "songs": [
   {
    "key": "I'm on Fire::H",
@@ -1419,12 +1419,20 @@
    "diffValue": "-0.453"
   },
   {
-   "key": "粋 -IKI-::H",
-   "title": "粋 -IKI-",
-   "genre": "粋 -IKI-",
+   "key": "Unknown Region::H",
+   "title": "Unknown Region",
+   "genre": "アラビアンプログレ",
+   "type": "H",
+   "diffType": "中",
+   "diffValue": "+0.200"
+  },
+  {
+   "key": "ma plumeⓊ::H",
+   "title": "ma plumeⓊ",
+   "genre": "アンジェリークⓊ",
    "type": "H",
    "diffType": "強",
-   "diffValue": "+0.526"
+   "diffValue": "+0.696"
   },
   {
    "key": "乙女繚乱 舞い咲き誇れⓊ::H",
@@ -1433,6 +1441,30 @@
    "type": "H",
    "diffType": "中",
    "diffValue": "+0.133"
+  },
+  {
+   "key": "VOLAQUAS::H",
+   "title": "VOLAQUAS",
+   "genre": "エンピリアルハイドロアートコア",
+   "type": "H",
+   "diffType": "中",
+   "diffValue": "+0.175"
+  },
+  {
+   "key": "夏色のセーブデータ::EX",
+   "title": "夏色のセーブデータ",
+   "genre": "オモイデチップチューン",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.540"
+  },
+  {
+   "key": "Mecha Kawa Breaker!!::H",
+   "title": "Mecha Kawa Breaker!!",
+   "genre": "カワイイブレイクコア",
+   "type": "H",
+   "diffType": "強",
+   "diffValue": "+0.780"
   },
   {
    "key": "VersaⓊ::H",
@@ -1445,7 +1477,7 @@
   {
    "key": "空駆けるスピードスター::EX",
    "title": "空駆けるスピードスター",
-   "genre": "空駆けるスピードスター",
+   "genre": "スターライトビート",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.400"
@@ -1453,18 +1485,10 @@
   {
    "key": "天泣::H",
    "title": "天泣",
-   "genre": "天泣",
+   "genre": "プログレッシブ",
    "type": "H",
    "diffType": "弱",
    "diffValue": "-0.495"
-  },
-  {
-   "key": "夏色のセーブデータ::EX",
-   "title": "夏色のセーブデータ",
-   "genre": "夏色のセーブデータ",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.540"
   },
   {
    "key": "ホーンテッド★メイドランチⓊ::H",
@@ -1475,12 +1499,12 @@
    "diffValue": "+0.021"
   },
   {
-   "key": "明滅の果てに::H",
-   "title": "明滅の果てに",
-   "genre": "明滅の果てに",
+   "key": "粋 -IKI-::H",
+   "title": "粋 -IKI-",
+   "genre": "ヤマトスピリット",
    "type": "H",
-   "diffType": "中",
-   "diffValue": "-0.222"
+   "diffType": "強",
+   "diffValue": "+0.526"
   },
   {
    "key": "左脳スパークⓊ::H",
@@ -1491,44 +1515,20 @@
    "diffValue": "-0.489"
   },
   {
+   "key": "明滅の果てに::H",
+   "title": "明滅の果てに",
+   "genre": "リベリオンメタル",
+   "type": "H",
+   "diffType": "中",
+   "diffValue": "-0.222"
+  },
+  {
    "key": "Hopes and Dreams/夢と希望::EX",
    "title": "Hopes and Dreams/夢と希望",
    "genre": "Hopes and Dreams/夢と希望",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.018"
-  },
-  {
-   "key": "ma plumeⓊ::H",
-   "title": "ma plumeⓊ",
-   "genre": "ma plumeⓊ",
-   "type": "H",
-   "diffType": "強",
-   "diffValue": "+0.696"
-  },
-  {
-   "key": "Mecha Kawa Breaker!!::H",
-   "title": "Mecha Kawa Breaker!!",
-   "genre": "Mecha Kawa Breaker!!",
-   "type": "H",
-   "diffType": "強",
-   "diffValue": "+0.780"
-  },
-  {
-   "key": "Unknown Region::H",
-   "title": "Unknown Region",
-   "genre": "Unknown Region",
-   "type": "H",
-   "diffType": "中",
-   "diffValue": "+0.200"
-  },
-  {
-   "key": "VOLAQUAS::H",
-   "title": "VOLAQUAS",
-   "genre": "VOLAQUAS",
-   "type": "H",
-   "diffType": "中",
-   "diffValue": "+0.175"
   },
   {
    "key": "嵐の唄::H",
