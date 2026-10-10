@@ -1,6 +1,6 @@
 {
  "level": 47,
- "updated": "2026-09-24",
+ "updated": "2026-10-05",
  "songs": [
   {
    "key": "お江戸花吹雪 TEYAN-day MIX::EX",
@@ -1735,32 +1735,32 @@
    "title": "透明はまだらに世界を告げてⓊ",
    "genre": "あさきのコラボロックⓊ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.836"
   },
   {
    "key": "ÜBER BLANKENESE::EX",
    "title": "ÜBER BLANKENESE",
    "genre": "ウインドシャッフル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.447"
   },
   {
    "key": "Vi∀::EX",
    "title": "Vi∀",
    "genre": "エピックノヴァ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.740"
   },
   {
    "key": "告げてみことや かのもとに::EX",
    "title": "告げてみことや かのもとに",
    "genre": "演説2",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.664"
   },
   {
    "key": "ハニートリック！！Ⓤ::EX",
@@ -1775,16 +1775,16 @@
    "title": "眠りの国のステラ",
    "genre": "空想ファンタジーシリーズ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.204"
   },
   {
    "key": "Necroxis Girl::EX",
    "title": "Necroxis Girl",
    "genre": "グリッチダブステップ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.179"
   },
   {
    "key": "TEKNO KEISER::EX",
@@ -1799,48 +1799,48 @@
    "title": "Sprite DigitalⓊ",
    "genre": "ドリーミードラムンⓊ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.363"
   },
   {
    "key": "Deep tenDon Reflex::EX",
    "title": "Deep tenDon Reflex",
    "genre": "丼ベース",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.423"
   },
   {
    "key": "Monkey Business::EX",
    "title": "Monkey Business",
    "genre": "ハードダンス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.745"
   },
   {
    "key": "A Certified Banger Moment::EX",
    "title": "A Certified Banger Moment",
    "genre": "バンギャー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.784"
   },
   {
    "key": "Saturn::EX",
    "title": "Saturn",
    "genre": "プログレッシブトライバル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.238"
   },
   {
    "key": "刃図羅::EX",
    "title": "刃図羅",
    "genre": "ラストアーツ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.356"
   },
   {
    "key": "HibikiⓊ::EX",
@@ -1855,8 +1855,8 @@
    "title": "Any%",
    "genre": "DTMスピードラン",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.055"
   },
   {
    "key": "maritare!::EX",

@@ -1,6 +1,6 @@
 {
  "level": 49,
- "updated": "2026-09-16",
+ "updated": "2026-10-05",
  "songs": [
   {
    "key": "I'm on Fire::EX",
@@ -695,8 +695,8 @@
    "title": "断罪のミメシス",
    "genre": "ジャッジメントシンフォニックスピードコア",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.213"
   },
   {
    "key": "Oort::EX",
@@ -711,8 +711,8 @@
    "title": "RUINA",
    "genre": "ハードサイスピードコア",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.672"
   },
   {
    "key": "魍魎乱舞::EX",
@@ -727,8 +727,8 @@
    "title": "Fate No.23Ⓤ",
    "genre": "レヴェラチューンⓊ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.380"
   },
   {
    "key": "精霊都市リトラ・ミュネ::EX",

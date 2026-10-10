@@ -1,6 +1,6 @@
 {
  "level": 48,
- "updated": "2026-09-15",
+ "updated": "2026-10-04",
  "songs": [
   {
    "key": "POP-STEP-UP::EX",
@@ -1271,8 +1271,8 @@
    "title": "ONYX",
    "genre": "ONYX",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.157"
   },
   {
    "key": "POLꞰAMAИIA::EX",
@@ -1303,56 +1303,56 @@
    "title": "Fragarach",
    "genre": "アンサラー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.511"
   },
   {
    "key": "Klopfgeist::EX",
    "title": "Klopfgeist",
    "genre": "オルタナティブアビス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.862"
   },
   {
    "key": "OVERDUE DEADEND::EX",
    "title": "OVERDUE DEADEND",
    "genre": "ガチャメタル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "弱",
+   "diffValue": "-0.686"
   },
   {
    "key": "朔望::EX",
    "title": "朔望",
    "genre": "ケルティックヴァース",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.549"
   },
   {
    "key": "JADAMGA::EX",
    "title": "JADAMGA",
    "genre": "ゴシックナイトメア2",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.810"
   },
   {
    "key": "その闇を薙いで::EX",
    "title": "その闇を薙いで",
    "genre": "ダークナイト",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.411"
   },
   {
    "key": "ちくたく²ちく²ぱ::EX",
    "title": "ちくたく²ちく²ぱ",
    "genre": "デンパズルビート",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.222"
   },
   {
    "key": "大釈迦::EX",
@@ -1360,15 +1360,15 @@
    "genre": "トラウマパンク",
    "type": "EX",
    "diffType": "弱",
-   "diffValue": "-0.485"
+   "diffValue": "-0.455"
   },
   {
    "key": "ラピストリアの約束Ⓤ::EX",
    "title": "ラピストリアの約束Ⓤ",
    "genre": "ドラムンコアダスト2Ⓤ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.583"
   },
   {
    "key": "Asian Trinity::EX",
@@ -1383,48 +1383,48 @@
    "title": "FUZIN RIZIN",
    "genre": "ハイパーデジメタル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.094"
   },
   {
    "key": "初音ミクの消失::EX",
    "title": "初音ミクの消失",
    "genre": "初音ミクの消失",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "弱",
+   "diffValue": "-0.655"
   },
   {
    "key": "Smintheus::EX",
    "title": "Smintheus",
    "genre": "ハムパラドックス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.522"
   },
   {
    "key": "Zt!ri△::EX",
    "title": "Zt!ri△",
    "genre": "フリージングコア",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.369"
   },
   {
    "key": "BOMBER!BOMBER!BABY!::EX",
    "title": "BOMBER!BOMBER!BABY!",
    "genre": "マグナムユーロ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.304"
   },
   {
    "key": "BitRacer::EX",
    "title": "BitRacer",
    "genre": "FMジャジーテック",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "詐称",
+   "diffValue": "+1.055"
   },
   {
    "key": "Concertare::H",

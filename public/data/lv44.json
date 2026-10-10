@@ -1,6 +1,6 @@
 {
  "level": 44,
- "updated": "2026-09-15",
+ "updated": "2026-10-05",
  "songs": [
   {
    "key": "I'm on Fire::H",
@@ -1631,32 +1631,32 @@
    "title": "アイドル",
    "genre": "アイドル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "弱",
+   "diffValue": "-0.500"
   },
   {
    "key": "地球防衛乙女パンナコッター::EX",
    "title": "地球防衛乙女パンナコッター",
    "genre": "ウチュウラブコメディ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.243"
   },
   {
    "key": "怪獣::EX",
    "title": "怪獣",
    "genre": "怪獣",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.267"
   },
   {
    "key": "スペクター・チェイサー::EX",
    "title": "スペクター・チェイサー",
    "genre": "怪談スウィング",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.329"
   },
   {
    "key": "Red Mountain::H",
@@ -1671,56 +1671,56 @@
    "title": "朔望",
    "genre": "ケルティックヴァース",
    "type": "H",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.324"
   },
   {
    "key": "モヘアⓊ::EX",
    "title": "モヘアⓊ",
    "genre": "ステッチⓊ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.028"
   },
   {
    "key": "太陽系デスコ::EX",
    "title": "太陽系デスコ",
    "genre": "太陽系デスコ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "弱",
+   "diffValue": "-0.429"
   },
   {
    "key": "テトリス::EX",
    "title": "テトリス",
    "genre": "テトリス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.057"
   },
   {
    "key": "魚氷に上り　耀よひて::EX",
    "title": "魚氷に上り　耀よひて",
    "genre": "ニコニコサンフラワーキッス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.252"
   },
   {
    "key": "RUINA::H",
    "title": "RUINA",
    "genre": "ハードサイスピードコア",
    "type": "H",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "詐称",
+   "diffValue": "+1.096"
   },
   {
    "key": "倍倍FIGHT!::EX",
    "title": "倍倍FIGHT!",
    "genre": "倍倍FIGHT!",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.178"
   },
   {
    "key": "精霊都市リトラ・ミュネ::H",
@@ -1735,24 +1735,24 @@
    "title": "KING",
    "genre": "KING",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.067"
   },
   {
    "key": "Neverland::EX",
    "title": "Neverland",
    "genre": "Neverland",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.092"
   },
   {
    "key": "Silent Flame,Never Fade::EX",
    "title": "Silent Flame,Never Fade",
    "genre": "Silent Flame,Never Fade",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.650"
   },
   {
    "key": "A change of probability::EX",

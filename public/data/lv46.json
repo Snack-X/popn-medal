@@ -1,6 +1,6 @@
 {
  "level": 46,
- "updated": "2026-09-24",
+ "updated": "2026-10-08",
  "songs": [
   {
    "key": "どうなっちゃったって::EX",
@@ -1843,6 +1843,14 @@
    "diffValue": "-0.242"
   },
   {
+   "key": "無意識のフィロソフィア::EX",
+   "title": "無意識のフィロソフィア",
+   "genre": "ハードトランス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.182"
+  },
+  {
    "key": "Sword of Vengeance::EX",
    "title": "Sword of Vengeance",
    "genre": "ハイスピードテックコア",
@@ -2079,16 +2087,16 @@
    "title": "MILKY HIGHWAY",
    "genre": "アマノガワレイヴ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.863"
   },
   {
    "key": "FUJIMORI -祭- FESTIVAL 2026::EX",
    "title": "FUJIMORI -祭- FESTIVAL 2026",
    "genre": "ウィザウチュナイ-シエテ-",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.000"
   },
   {
    "key": "Crimson Eyes::EX",
@@ -2103,16 +2111,16 @@
    "title": "祭囃子",
    "genre": "おてんばダンス",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.345"
   },
   {
    "key": "華麗なる！音戯探偵ひなビタ♫::EX",
    "title": "華麗なる！音戯探偵ひなビタ♫",
    "genre": "オトギタンテイ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.017"
   },
   {
    "key": "夏色のセーブデータⓊ::EX",
@@ -2127,21 +2135,29 @@
    "title": "レシピのリドル",
    "genre": "ガールズティーパーティー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.162"
   },
   {
    "key": "心転々::EX",
    "title": "心転々",
    "genre": "コロコロック",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.364"
   },
   {
    "key": "人妖絵巻其の一「狐」～ 紅楼ノ夢 ～Ⓤ::EX",
    "title": "人妖絵巻其の一「狐」～ 紅楼ノ夢 ～Ⓤ",
    "genre": "人妖絵巻1Ⓤ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.178"
+  },
+  {
+   "key": "焔迅-令式-::EX",
+   "title": "焔迅-令式-",
+   "genre": "スカーレット3",
    "type": "EX",
    "diffType": null,
    "diffValue": null
@@ -2159,6 +2175,14 @@
    "title": "終末の序曲〜オワリノハジマリ〜Ⓤ",
    "genre": "ダークネス4Ⓤ",
    "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.278"
+  },
+  {
+   "key": "Foundation of our love -Tokyo Bay Mix-::EX",
+   "title": "Foundation of our love -Tokyo Bay Mix-",
+   "genre": "トランスREMIX",
+   "type": "EX",
    "diffType": null,
    "diffValue": null
   },
@@ -2167,56 +2191,56 @@
    "title": "さらさ",
    "genre": "トワ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.043"
   },
   {
    "key": "TOGETOGE feat.パンダの流儀::EX",
    "title": "TOGETOGE feat.パンダの流儀",
    "genre": "ハーツ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "弱",
+   "diffValue": "-0.451"
   },
   {
    "key": "ビビッド ☆+*。キラキライム::EX",
    "title": "ビビッド ☆+*。キラキライム",
    "genre": "ハピコア",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.536"
   },
   {
    "key": "Daisuke::EX",
    "title": "Daisuke",
    "genre": "ユーロビート",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.173"
   },
   {
    "key": "SeLaS::EX",
    "title": "SeLaS",
    "genre": "リプルトーン",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.275"
   },
   {
    "key": "Tizona d'El Cid::EX",
    "title": "Tizona d'El Cid",
    "genre": "MPB",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.235"
   },
   {
    "key": "トーキョーサマーナイト（華金Remix）::EX",
    "title": "トーキョーサマーナイト（華金Remix）",
    "genre": "TGIFフィーバー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.100"
   },
   {
    "key": "School Life::EX",

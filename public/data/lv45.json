@@ -1,6 +1,6 @@
 {
  "level": 45,
- "updated": "2026-09-15",
+ "updated": "2026-10-05",
  "songs": [
   {
    "key": "Bubble Bagpipe Hour::EX",
@@ -1703,85 +1703,93 @@
    "title": "いますぐ輪廻",
    "genre": "いますぐ輪廻",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.083"
   },
   {
    "key": "Wow Wow VENUS 2026::EX",
    "title": "Wow Wow VENUS 2026",
    "genre": "ウィザウチュナイ-クアトロ-R",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.122"
   },
   {
    "key": "ウミユリ海底譚::EX",
    "title": "ウミユリ海底譚",
    "genre": "ウミユリ海底譚",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.452"
   },
   {
    "key": "This love::EX",
    "title": "This love",
    "genre": "エンパシー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "強",
+   "diffValue": "+0.415"
   },
   {
    "key": "オーバーライド::EX",
    "title": "オーバーライド",
    "genre": "オーバーライド",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.014"
   },
   {
    "key": "HYPER LUV::EX",
    "title": "HYPER LUV",
    "genre": "オービタリック K-スタイル",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.080"
   },
   {
    "key": "BITTER-ENDER::EX",
    "title": "BITTER-ENDER",
    "genre": "ガルタナネオ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.171"
   },
   {
    "key": "Sugar Holic Candy Magic::EX",
    "title": "Sugar Holic Candy Magic",
    "genre": "スイートウィスパー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.400"
   },
   {
    "key": "なんてシュペール::EX",
    "title": "なんてシュペール",
    "genre": "スウィートリドルポップ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.200"
   },
   {
    "key": "Secret Rouge::EX",
    "title": "Secret Rouge",
    "genre": "デジタル J-ポップ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.207"
   },
   {
    "key": "Take It! Make It!::EX",
    "title": "Take It! Make It!",
    "genre": "ときめきハウス",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.554"
+  },
+  {
+   "key": "H@ppy Choice::EX",
+   "title": "H@ppy Choice",
+   "genre": "メロコアR",
    "type": "EX",
    "diffType": null,
    "diffValue": null
@@ -1791,8 +1799,8 @@
    "title": "幽世幻夜",
    "genre": "モダンジャパネスク",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.200"
   },
   {
    "key": "夢色ワンダー::EX",
@@ -1807,40 +1815,40 @@
    "title": "Fate No.23Ⓤ",
    "genre": "レヴェラチューンⓊ",
    "type": "H",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.352"
   },
   {
    "key": "雪のラヴニーナ::EX",
    "title": "雪のラヴニーナ",
    "genre": "ロシアンシンフォニー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.077"
   },
   {
    "key": "charm♡you::EX",
    "title": "charm♡you",
    "genre": "charm♡you",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "+0.000"
   },
   {
    "key": "ブロックしよ♡::EX",
    "title": "ブロックしよ♡",
    "genre": "SNSミクスチャー",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.336"
   },
   {
    "key": "隅田川夏恋歌Ⓤ::EX",
    "title": "隅田川夏恋歌Ⓤ",
    "genre": "A.I.デイトポップⓊ",
    "type": "EX",
-   "diffType": null,
-   "diffValue": null
+   "diffType": "中",
+   "diffValue": "-0.026"
   },
   {
    "key": "kaleidoscope::EX",
