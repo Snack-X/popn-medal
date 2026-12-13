@@ -1,6 +1,6 @@
 {
  "level": 44,
- "updated": "2026-10-05",
+ "updated": "2026-12-04",
  "songs": [
   {
    "key": "I'm on Fire::H",
@@ -1531,12 +1531,20 @@
    "diffValue": "+0.018"
   },
   {
-   "key": "嵐の唄::H",
-   "title": "嵐の唄",
-   "genre": "嵐の唄",
-   "type": "H",
-   "diffType": "強",
-   "diffValue": "+0.855"
+   "key": "囚われの魔女人形::EX",
+   "title": "囚われの魔女人形",
+   "genre": "アンティークワルツ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.437"
+  },
+  {
+   "key": "Bomb be love::EX",
+   "title": "Bomb be love",
+   "genre": "エヴォリューションディスコ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.751"
   },
   {
    "key": "覚悟せよ！エンタンメ～ン ～より身の切り売り自暴自棄版～::EX",
@@ -1547,57 +1555,9 @@
    "diffValue": "-0.259"
   },
   {
-   "key": "昏き甲鉄のヴェルガ::EX",
-   "title": "昏き甲鉄のヴェルガ",
-   "genre": "昏き甲鉄のヴェルガ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.150"
-  },
-  {
-   "key": "囚われの魔女人形::EX",
-   "title": "囚われの魔女人形",
-   "genre": "囚われの魔女人形",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.437"
-  },
-  {
-   "key": "リメンバーリメンバー::EX",
-   "title": "リメンバーリメンバー",
-   "genre": "レイニーワルツ(ReGLOSS)",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.139"
-  },
-  {
-   "key": "Bomb be love::EX",
-   "title": "Bomb be love",
-   "genre": "Bomb be love",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.751"
-  },
-  {
-   "key": "CRAZY ARTS::EX",
-   "title": "CRAZY ARTS",
-   "genre": "CRAZY ARTS",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.560"
-  },
-  {
-   "key": "Follow Tomorrow -fleufleu Edition-::EX",
-   "title": "Follow Tomorrow -fleufleu Edition-",
-   "genre": "Follow Tomorrow -fleufleu Edition-",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.126"
-  },
-  {
    "key": "MAX KARAI::H",
    "title": "MAX KARAI",
-   "genre": "MAX KARAI",
+   "genre": "激辛コア",
    "type": "H",
    "diffType": "強",
    "diffValue": "+0.580"
@@ -1605,7 +1565,7 @@
   {
    "key": "Moving on::EX",
    "title": "Moving on",
-   "genre": "Moving on",
+   "genre": "サイケデリックトランス",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.480"
@@ -1613,7 +1573,7 @@
   {
    "key": "pandora-追憶の彼方へ-::EX",
    "title": "pandora-追憶の彼方へ-",
-   "genre": "pandora-追憶の彼方へ-",
+   "genre": "トランス BAND",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.178"
@@ -1621,10 +1581,50 @@
   {
    "key": "THX 4::H",
    "title": "THX 4",
-   "genre": "THX 4",
+   "genre": "ノア",
    "type": "H",
    "diffType": "中",
    "diffValue": "+0.225"
+  },
+  {
+   "key": "昏き甲鉄のヴェルガ::EX",
+   "title": "昏き甲鉄のヴェルガ",
+   "genre": "ファンタジア",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.150"
+  },
+  {
+   "key": "嵐の唄::H",
+   "title": "嵐の唄",
+   "genre": "フォレストファンク",
+   "type": "H",
+   "diffType": "強",
+   "diffValue": "+0.855"
+  },
+  {
+   "key": "CRAZY ARTS::EX",
+   "title": "CRAZY ARTS",
+   "genre": "ボンバーラップ",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.560"
+  },
+  {
+   "key": "リメンバーリメンバー::EX",
+   "title": "リメンバーリメンバー",
+   "genre": "レイニーワルツ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.139"
+  },
+  {
+   "key": "Follow Tomorrow -fleufleu Edition-::EX",
+   "title": "Follow Tomorrow -fleufleu Edition-",
+   "genre": "J-ダンスポップ BAND",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.126"
   },
   {
    "key": "アイドル::EX",
@@ -1663,6 +1663,14 @@
    "title": "Red Mountain",
    "genre": "カウボーイ2",
    "type": "H",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "moffing 猫叉Master meets β2 黒パカミックス::EX",
+   "title": "moffing 猫叉Master meets β2 黒パカミックス",
+   "genre": "クロモフロック",
+   "type": "EX",
    "diffType": null,
    "diffValue": null
   },
@@ -1723,6 +1731,22 @@
    "diffValue": "+0.178"
   },
   {
+   "key": "Neverland::EX",
+   "title": "Neverland",
+   "genre": "ハッピーフューチャーベース",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.092"
+  },
+  {
+   "key": "MOBO☆MOGA::EX",
+   "title": "MOBO☆MOGA",
+   "genre": "フレンチポップ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "精霊都市リトラ・ミュネ::H",
    "title": "精霊都市リトラ・ミュネ",
    "genre": "レジェンダリ",
@@ -1737,14 +1761,6 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.067"
-  },
-  {
-   "key": "Neverland::EX",
-   "title": "Neverland",
-   "genre": "Neverland",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.092"
   },
   {
    "key": "Silent Flame,Never Fade::EX",

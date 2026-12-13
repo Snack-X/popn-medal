@@ -1,6 +1,6 @@
 {
  "level": 50,
- "updated": "2026-09-15",
+ "updated": "2026-12-08",
  "songs": [
   {
    "key": "シュレーディンガーの猫::EX",
@@ -205,10 +205,18 @@
   {
    "key": "THX 4::EX",
    "title": "THX 4",
-   "genre": "THX 4",
+   "genre": "ノア",
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.722"
+  },
+  {
+   "key": "月華寥明::EX",
+   "title": "月華寥明",
+   "genre": "禅ジャズ2",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   }
  ]
 }

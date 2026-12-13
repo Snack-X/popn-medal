@@ -1,6 +1,6 @@
 {
  "level": 46,
- "updated": "2026-10-08",
+ "updated": "2026-12-04",
  "songs": [
   {
    "key": "どうなっちゃったって::EX",
@@ -1923,25 +1923,25 @@
    "diffValue": "-0.580"
   },
   {
-   "key": "あるビー！ feat.ころねぽち::EX",
-   "title": "あるビー！ feat.ころねぽち",
-   "genre": "あるビー！ feat.ころねぽち",
+   "key": "storia::EX",
+   "title": "storia",
+   "genre": "エテリアル",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.051"
+   "diffValue": "+0.117"
   },
   {
-   "key": "カジノファイヤーことみちゃん::EX",
-   "title": "カジノファイヤーことみちゃん",
-   "genre": "カジノファイヤーことみちゃん(ReGLOSS)",
+   "key": "Surfing Area51::EX",
+   "title": "Surfing Area51",
+   "genre": "エレクトロサーフロック",
    "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.656"
+   "diffType": "中",
+   "diffValue": "-0.267"
   },
   {
    "key": "murmur twins (hotchpotch pop ver.)::EX",
    "title": "murmur twins (hotchpotch pop ver.)",
-   "genre": "カドルコア(ReGLOSS)",
+   "genre": "カドルコア",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.140"
@@ -1949,26 +1949,42 @@
   {
    "key": "すすめ！キッチンカー::EX",
    "title": "すすめ！キッチンカー",
-   "genre": "すすめ！キッチンカー",
+   "genre": "カートゥーンクッキング",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.368"
   },
   {
-   "key": "装填昇天エクソシスト::EX",
-   "title": "装填昇天エクソシスト",
-   "genre": "装填昇天エクソシスト",
+   "key": "Heavenly Good Morning!::EX",
+   "title": "Heavenly Good Morning!",
+   "genre": "シャイニーゴスペル",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.009"
+   "diffValue": "-0.389"
   },
   {
-   "key": "轟け！恋のビーンボール！！（STARDOM Remix）::EX",
-   "title": "轟け！恋のビーンボール！！（STARDOM Remix）",
-   "genre": "轟け！恋のビーンボール！！（STARDOM Remix）",
+   "key": "DOKIDOKI☆シューティングスター::EX",
+   "title": "DOKIDOKI☆シューティングスター",
+   "genre": "彗星ブギ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.011"
+  },
+  {
+   "key": "Rushiest Rush::EX",
+   "title": "Rushiest Rush",
+   "genre": "チッピンステップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.094"
+  },
+  {
+   "key": "カジノファイヤーことみちゃん::EX",
+   "title": "カジノファイヤーことみちゃん",
+   "genre": "電波",
    "type": "EX",
    "diffType": "強",
-   "diffValue": "+0.720"
+   "diffValue": "+0.656"
   },
   {
    "key": "曇天Ⓤ::EX",
@@ -1979,6 +1995,14 @@
    "diffValue": "+0.133"
   },
   {
+   "key": "装填昇天エクソシスト::EX",
+   "title": "装填昇天エクソシスト",
+   "genre": "バスターメタル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.009"
+  },
+  {
    "key": "悲報！ワイ！ニート！::EX",
    "title": "悲報！ワイ！ニート！",
    "genre": "悲報！ワイ！ニート！",
@@ -1987,12 +2011,36 @@
    "diffValue": "+0.089"
   },
   {
-   "key": "まっぷたツートンソウル::EX",
-   "title": "まっぷたツートンソウル",
-   "genre": "まっぷたツートンソウル",
+   "key": "あるビー！ feat.ころねぽち::EX",
+   "title": "あるビー！ feat.ころねぽち",
+   "genre": "ピコピコ電波ソング",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.242"
+   "diffValue": "-0.051"
+  },
+  {
+   "key": "Tripping Jumping::EX",
+   "title": "Tripping Jumping",
+   "genre": "ファンキーブレイクス",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.000"
+  },
+  {
+   "key": "轟け！恋のビーンボール！！（STARDOM Remix）::EX",
+   "title": "轟け！恋のビーンボール！！（STARDOM Remix）",
+   "genre": "ベースボールヒロインREMIX",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.720"
+  },
+  {
+   "key": "Yuni's Nocturnal Days::EX",
+   "title": "Yuni's Nocturnal Days",
+   "genre": "ミッドナイトスウィング",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.011"
   },
   {
    "key": "キセキはじまり☆Ⓤ::EX",
@@ -2001,6 +2049,22 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.105"
+  },
+  {
+   "key": "まっぷたツートンソウル::EX",
+   "title": "まっぷたツートンソウル",
+   "genre": "ヨフカシプロジェクト1",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.242"
+  },
+  {
+   "key": "BLAKE::EX",
+   "title": "BLAKE",
+   "genre": "ラウドロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.036"
   },
   {
    "key": "Little Rock OvertureⓊ::EX",
@@ -2017,70 +2081,6 @@
    "type": "EX",
    "diffType": "弱",
    "diffValue": "-0.829"
-  },
-  {
-   "key": "BLAKE::EX",
-   "title": "BLAKE",
-   "genre": "BLAKE",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.036"
-  },
-  {
-   "key": "DOKIDOKI☆シューティングスター::EX",
-   "title": "DOKIDOKI☆シューティングスター",
-   "genre": "DOKIDOKI☆シューティングスター",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.011"
-  },
-  {
-   "key": "Heavenly Good Morning!::EX",
-   "title": "Heavenly Good Morning!",
-   "genre": "Heavenly Good Morning!",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.389"
-  },
-  {
-   "key": "Rushiest Rush::EX",
-   "title": "Rushiest Rush",
-   "genre": "Rushiest Rush",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.094"
-  },
-  {
-   "key": "storia::EX",
-   "title": "storia",
-   "genre": "storia",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.117"
-  },
-  {
-   "key": "Surfing Area51::EX",
-   "title": "Surfing Area51",
-   "genre": "Surfing Area51",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.267"
-  },
-  {
-   "key": "Tripping Jumping::EX",
-   "title": "Tripping Jumping",
-   "genre": "Tripping Jumping",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.000"
-  },
-  {
-   "key": "Yuni's Nocturnal Days::EX",
-   "title": "Yuni's Nocturnal Days",
-   "genre": "Yuni's Nocturnal Days",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.011"
   },
   {
    "key": "MILKY HIGHWAY::EX",
@@ -2171,12 +2171,28 @@
    "diffValue": null
   },
   {
+   "key": "月華寥明::H",
+   "title": "月華寥明",
+   "genre": "禅ジャズ2",
+   "type": "H",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "終末の序曲〜オワリノハジマリ〜Ⓤ::EX",
    "title": "終末の序曲〜オワリノハジマリ〜Ⓤ",
    "genre": "ダークネス4Ⓤ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.278"
+  },
+  {
+   "key": "TEKNO KEISER::EX",
+   "title": "TEKNO KEISER",
+   "genre": "デステクノ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "Foundation of our love -Tokyo Bay Mix-::EX",
@@ -2209,6 +2225,14 @@
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.536"
+  },
+  {
+   "key": "How Many Eyes On You?Ⓤ::EX",
+   "title": "How Many Eyes On You?Ⓤ",
+   "genre": "ハピネスモータウンⓊ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "Daisuke::EX",

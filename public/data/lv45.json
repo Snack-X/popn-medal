@@ -1,6 +1,6 @@
 {
  "level": 45,
- "updated": "2026-10-05",
+ "updated": "2026-12-04",
  "songs": [
   {
    "key": "Bubble Bagpipe Hour::EX",
@@ -1635,12 +1635,44 @@
    "diffValue": "-0.324"
   },
   {
+   "key": "Twinkle Wonderland -Sparkle Wonderland-::EX",
+   "title": "Twinkle Wonderland -Sparkle Wonderland-",
+   "genre": "トゥインクルポップ BAND",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.325"
+  },
+  {
+   "key": "乱膳の舞姫::EX",
+   "title": "乱膳の舞姫",
+   "genre": "バルカニックロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.141"
+  },
+  {
+   "key": "BROADWAY QUEENS::EX",
+   "title": "BROADWAY QUEENS",
+   "genre": "ビッグバンドミュージカル",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.667"
+  },
+  {
    "key": "走れメロンパンⓊ::EX",
    "title": "走れメロンパンⓊ",
    "genre": "フォーエバーフレンズⓊ",
    "type": "EX",
    "diffType": "弱",
    "diffValue": "-0.606"
+  },
+  {
+   "key": "Amazing Bomberman::EX",
+   "title": "Amazing Bomberman",
+   "genre": "ボンバーテクノ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.309"
   },
   {
    "key": "メズマライザー::EX",
@@ -1651,49 +1683,17 @@
    "diffValue": "-0.441"
   },
   {
-   "key": "乱膳の舞姫::EX",
-   "title": "乱膳の舞姫",
-   "genre": "乱膳の舞姫",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.141"
-  },
-  {
-   "key": "Amazing Bomberman::EX",
-   "title": "Amazing Bomberman",
-   "genre": "Amazing Bomberman",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.309"
-  },
-  {
-   "key": "BROADWAY QUEENS::EX",
-   "title": "BROADWAY QUEENS",
-   "genre": "BROADWAY QUEENS",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.667"
-  },
-  {
    "key": "Que Sera Sera::EX",
    "title": "Que Sera Sera",
-   "genre": "Que Sera Sera",
+   "genre": "モダンカントリー",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.140"
   },
   {
-   "key": "Twinkle Wonderland -Sparkle Wonderland-::EX",
-   "title": "Twinkle Wonderland -Sparkle Wonderland-",
-   "genre": "Twinkle Wonderland -Sparkle Wonderland-",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.325"
-  },
-  {
    "key": "Viden::EX",
    "title": "Viden",
-   "genre": "Viden",
+   "genre": "リリカルベース",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.022"
@@ -1755,6 +1755,22 @@
    "diffValue": "+0.171"
   },
   {
+   "key": "charm♡you::EX",
+   "title": "charm♡you",
+   "genre": "キューティーシャッフル",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.000"
+  },
+  {
+   "key": "Escape Dimension::EX",
+   "title": "Escape Dimension",
+   "genre": "コスミック2",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "Sugar Holic Candy Magic::EX",
    "title": "Sugar Holic Candy Magic",
    "genre": "スイートウィスパー",
@@ -1769,6 +1785,14 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.200"
+  },
+  {
+   "key": "Acrux::H",
+   "title": "Acrux",
+   "genre": "スターリーハイパートランス",
+   "type": "H",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "Secret Rouge::EX",
@@ -1827,12 +1851,20 @@
    "diffValue": "-0.077"
   },
   {
-   "key": "charm♡you::EX",
-   "title": "charm♡you",
-   "genre": "charm♡you",
+   "key": "隅田川夏恋歌Ⓤ::EX",
+   "title": "隅田川夏恋歌Ⓤ",
+   "genre": "A.I.デイトポップⓊ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.000"
+   "diffValue": "-0.026"
+  },
+  {
+   "key": "時が戻れば...Ⓤ::EX",
+   "title": "時が戻れば...Ⓤ",
+   "genre": "J-ハウスⓊ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "ブロックしよ♡::EX",
@@ -1841,14 +1873,6 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.336"
-  },
-  {
-   "key": "隅田川夏恋歌Ⓤ::EX",
-   "title": "隅田川夏恋歌Ⓤ",
-   "genre": "A.I.デイトポップⓊ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.026"
   },
   {
    "key": "kaleidoscope::EX",

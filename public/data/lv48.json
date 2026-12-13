@@ -1,6 +1,6 @@
 {
  "level": 48,
- "updated": "2026-10-04",
+ "updated": "2026-12-04",
  "songs": [
   {
    "key": "POP-STEP-UP::EX",
@@ -1203,12 +1203,12 @@
    "diffValue": "-0.932"
   },
   {
-   "key": "円環のヴァルキュリア -lopulla tragedia-::EX",
-   "title": "円環のヴァルキュリア -lopulla tragedia-",
-   "genre": "円環のヴァルキュリア -lopulla tragedia-",
+   "key": "High & Low::EX",
+   "title": "High & Low",
+   "genre": "アラビアンハードダンス",
    "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.995"
+   "diffType": "中",
+   "diffValue": "+0.127"
   },
   {
    "key": "なまいきプリンセスⓊ::EX",
@@ -1219,6 +1219,46 @@
    "diffValue": "-0.350"
   },
   {
+   "key": "Yum Yum OYACHU::EX",
+   "title": "Yum Yum OYACHU",
+   "genre": "カーホップベース",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.576"
+  },
+  {
+   "key": "Dawn Saga::EX",
+   "title": "Dawn Saga",
+   "genre": "ケルティックトランスステップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.246"
+  },
+  {
+   "key": "Hold the Pickles!!::EX",
+   "title": "Hold the Pickles!!",
+   "genre": "ジャックポット",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.119"
+  },
+  {
+   "key": "ONYX::EX",
+   "title": "ONYX",
+   "genre": "デジタルサイバーロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.157"
+  },
+  {
+   "key": "Flower-Band ver.-::EX",
+   "title": "Flower-Band ver.-",
+   "genre": "トランスコア BAND",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.376"
+  },
+  {
    "key": "零と弌の鍵の唄Ⓤ::EX",
    "title": "零と弌の鍵の唄Ⓤ",
    "genre": "バイナリーpfⓊ",
@@ -1227,76 +1267,36 @@
    "diffValue": "+0.412"
   },
   {
-   "key": "ミラクル☆喫茶::EX",
-   "title": "ミラクル☆喫茶",
-   "genre": "ミラクル☆喫茶",
-   "type": "EX",
-   "diffType": "強",
-   "diffValue": "+0.843"
-  },
-  {
-   "key": "Dawn Saga::EX",
-   "title": "Dawn Saga",
-   "genre": "Dawn Saga",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.246"
-  },
-  {
-   "key": "Flower-Band ver.-::EX",
-   "title": "Flower-Band ver.-",
-   "genre": "Flower-Band ver.-",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.376"
-  },
-  {
-   "key": "High & Low::EX",
-   "title": "High & Low",
-   "genre": "High & Low",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.127"
-  },
-  {
-   "key": "Hold the Pickles!!::EX",
-   "title": "Hold the Pickles!!",
-   "genre": "Hold the Pickles!!",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.119"
-  },
-  {
-   "key": "ONYX::EX",
-   "title": "ONYX",
-   "genre": "ONYX",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.157"
-  },
-  {
-   "key": "POLꞰAMAИIA::EX",
-   "title": "POLꞰAMAИIA",
-   "genre": "POLꞰAMAИIA",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "-0.146"
-  },
-  {
    "key": "Primitive Whimsical Chopped Salad::EX",
    "title": "Primitive Whimsical Chopped Salad",
-   "genre": "Primitive Whimsical Chopped Salad",
+   "genre": "ベジグレッシブ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.036"
   },
   {
-   "key": "Yum Yum OYACHU::EX",
-   "title": "Yum Yum OYACHU",
-   "genre": "Yum Yum OYACHU",
+   "key": "ミラクル☆喫茶::EX",
+   "title": "ミラクル☆喫茶",
+   "genre": "ポップコーンパーティー2",
    "type": "EX",
    "diffType": "強",
-   "diffValue": "+0.576"
+   "diffValue": "+0.843"
+  },
+  {
+   "key": "POLꞰAMAИIA::EX",
+   "title": "POLꞰAMAИIA",
+   "genre": "ポルカ2020",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.146"
+  },
+  {
+   "key": "円環のヴァルキュリア -lopulla tragedia-::EX",
+   "title": "円環のヴァルキュリア -lopulla tragedia-",
+   "genre": "ミュージカルファンタジー",
+   "type": "EX",
+   "diffType": "強",
+   "diffValue": "+0.995"
   },
   {
    "key": "Fragarach::EX",
@@ -1305,6 +1305,14 @@
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.511"
+  },
+  {
+   "key": "滲 ever since that moment::EX",
+   "title": "滲 ever since that moment",
+   "genre": "エモホップ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "Klopfgeist::EX",

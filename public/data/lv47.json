@@ -1,6 +1,6 @@
 {
  "level": 47,
- "updated": "2026-10-05",
+ "updated": "2026-12-04",
  "songs": [
   {
    "key": "お江戸花吹雪 TEYAN-day MIX::EX",
@@ -1443,6 +1443,14 @@
    "diffValue": "-0.963"
   },
   {
+   "key": "Amulet of Enbarr::EX",
+   "title": "Amulet of Enbarr",
+   "genre": "アイリッシュミソロジー",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "-0.143"
+  },
+  {
    "key": "Head Scratcher::EX",
    "title": "Head Scratcher",
    "genre": "インテリジェントジャズ",
@@ -1635,20 +1643,20 @@
    "diffValue": "+0.970"
   },
   {
+   "key": "ハートのフリット::EX",
+   "title": "ハートのフリット",
+   "genre": "アゲモノハードバップ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.027"
+  },
+  {
    "key": "朱と碧のランページ::EX",
    "title": "朱と碧のランページ",
-   "genre": "朱と碧のランページ(ReGLOSS)",
+   "genre": "アニマソング",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.311"
-  },
-  {
-   "key": "アルファ・スカイ::EX",
-   "title": "アルファ・スカイ",
-   "genre": "アルファ・スカイ",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.039"
   },
   {
    "key": "一触即発☆禅ガールⓊ::EX",
@@ -1667,20 +1675,28 @@
    "diffValue": "+0.587"
   },
   {
+   "key": "The Die is cast.::EX",
+   "title": "The Die is cast.",
+   "genre": "ガールズスピードコア",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.400"
+  },
+  {
+   "key": "astral_dismantle::EX",
+   "title": "astral_dismantle",
+   "genre": "コスモボヤージュ",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.324"
+  },
+  {
    "key": "千本桜Ⓤ::EX",
    "title": "千本桜Ⓤ",
    "genre": "千本桜Ⓤ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.183"
-  },
-  {
-   "key": "ハートのフリット::EX",
-   "title": "ハートのフリット",
-   "genre": "ハートのフリット",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.027"
   },
   {
    "key": "cobaltⓊ::EX",
@@ -1691,28 +1707,28 @@
    "diffValue": "+0.480"
   },
   {
-   "key": "astral_dismantle::EX",
-   "title": "astral_dismantle",
-   "genre": "astral_dismantle",
+   "key": "Levitation Minneapolis::EX",
+   "title": "Levitation Minneapolis",
+   "genre": "フローティングフュージョン",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "+0.324"
+   "diffValue": "-0.183"
   },
   {
    "key": "Cookie Bouquets::EX",
    "title": "Cookie Bouquets",
-   "genre": "Cookie Bouquets",
+   "genre": "ブレイクコア",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.365"
   },
   {
-   "key": "Levitation Minneapolis::EX",
-   "title": "Levitation Minneapolis",
-   "genre": "Levitation Minneapolis",
+   "key": "アルファ・スカイ::EX",
+   "title": "アルファ・スカイ",
+   "genre": "ブレスドワルツ",
    "type": "EX",
    "diffType": "中",
-   "diffValue": "-0.183"
+   "diffValue": "+0.039"
   },
   {
    "key": "Electronic or Treat!Ⓤ::EX",
@@ -1721,14 +1737,6 @@
    "type": "EX",
    "diffType": "強",
    "diffValue": "+0.400"
-  },
-  {
-   "key": "The Die is cast.::EX",
-   "title": "The Die is cast.",
-   "genre": "The Die is cast.",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.400"
   },
   {
    "key": "透明はまだらに世界を告げてⓊ::EX",
@@ -1763,6 +1771,14 @@
    "diffValue": "+0.664"
   },
   {
+   "key": "神よ、ニャンコを与えたまえ！::EX",
+   "title": "神よ、ニャンコを与えたまえ！",
+   "genre": "おまじニャい",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
    "key": "ハニートリック！！Ⓤ::EX",
    "title": "ハニートリック！！Ⓤ",
    "genre": "解明ヒロインⓊ",
@@ -1785,14 +1801,6 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.179"
-  },
-  {
-   "key": "TEKNO KEISER::EX",
-   "title": "TEKNO KEISER",
-   "genre": "デステクノ",
-   "type": "EX",
-   "diffType": null,
-   "diffValue": null
   },
   {
    "key": "Sprite DigitalⓊ::EX",

@@ -1,6 +1,6 @@
 {
  "level": 49,
- "updated": "2026-10-05",
+ "updated": "2026-12-08",
  "songs": [
   {
    "key": "I'm on Fire::EX",
@@ -619,49 +619,25 @@
    "diffValue": "-0.564"
   },
   {
-   "key": "嵐の唄::EX",
-   "title": "嵐の唄",
-   "genre": "嵐の唄",
-   "type": "EX",
-   "diffType": "別格",
-   "diffValue": "+1.114"
-  },
-  {
-   "key": "ホットドッグドカぐいレース!!!!::EX",
-   "title": "ホットドッグドカぐいレース!!!!",
-   "genre": "ホットドッグドカぐいレース!!!!",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.278"
-  },
-  {
-   "key": "真夜中のun thé noir::EX",
-   "title": "真夜中のun thé noir",
-   "genre": "真夜中のun thé noir",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.345"
-  },
-  {
-   "key": "竜を狩る者::EX",
-   "title": "竜を狩る者",
-   "genre": "竜を狩る者",
-   "type": "EX",
-   "diffType": "弱",
-   "diffValue": "-0.542"
-  },
-  {
    "key": "AVEL::EX",
    "title": "AVEL",
-   "genre": "AVEL",
+   "genre": "エデン",
    "type": "EX",
    "diffType": "別格",
    "diffValue": "+1.032"
   },
   {
+   "key": "竜を狩る者::EX",
+   "title": "竜を狩る者",
+   "genre": "クリティカルケルト",
+   "type": "EX",
+   "diffType": "弱",
+   "diffValue": "-0.542"
+  },
+  {
    "key": "MAX KARAI::EX",
    "title": "MAX KARAI",
-   "genre": "MAX KARAI",
+   "genre": "激辛コア",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.109"
@@ -669,7 +645,7 @@
   {
    "key": "No Border::EX",
    "title": "No Border",
-   "genre": "No Border",
+   "genre": "トランス",
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.315"
@@ -677,10 +653,34 @@
   {
    "key": "Step forward::EX",
    "title": "Step forward",
-   "genre": "Step forward",
+   "genre": "バトルプログレッシブ",
    "type": "EX",
    "diffType": "中",
    "diffValue": "-0.192"
+  },
+  {
+   "key": "ホットドッグドカぐいレース!!!!::EX",
+   "title": "ホットドッグドカぐいレース!!!!",
+   "genre": "フードファイト",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.278"
+  },
+  {
+   "key": "嵐の唄::EX",
+   "title": "嵐の唄",
+   "genre": "フォレストファンク",
+   "type": "EX",
+   "diffType": "別格",
+   "diffValue": "+1.114"
+  },
+  {
+   "key": "真夜中のun thé noir::EX",
+   "title": "真夜中のun thé noir",
+   "genre": "ヨーロピアンブレイクコア2",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.345"
   },
   {
    "key": "Red Mountain::EX",
@@ -697,6 +697,14 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.213"
+  },
+  {
+   "key": "Acrux::EX",
+   "title": "Acrux",
+   "genre": "スターリーハイパートランス",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "Oort::EX",
@@ -734,6 +742,14 @@
    "key": "精霊都市リトラ・ミュネ::EX",
    "title": "精霊都市リトラ・ミュネ",
    "genre": "レジェンダリ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "儚キ戀ノ幻想譚::EX",
+   "title": "儚キ戀ノ幻想譚",
+   "genre": "和風歌謡硬核音楽",
    "type": "EX",
    "diffType": null,
    "diffValue": null
