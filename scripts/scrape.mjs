@@ -16,23 +16,30 @@ if (levels.length === 0 || levels.some((n) => !Number.isInteger(n))) {
   process.exit(1);
 }
 
-// "| \[pe\] |  | [トランスコア<span>Ⓤ</span>(EX)](/難易度表/...) | FLOWER<span>Ⓤ</span> | ... |"
+// "| \[pe\] |  | [トランスコア[**Ⓤ**]{color="orangered"}(EX)](/難易度表/...) | FLOWER[**Ⓤ**]{color="orangered"} | ... |"
 // Escaped delimiters can appear inside link text (e.g. "[speedstar\[02\](EX)](/...)"), so they
-// are hidden behind placeholder characters while the link/span regexes run.
+// are hidden behind placeholder characters while the markup regexes run.
 const ESCAPES = [
   ["[", "\u0001"],
   ["]", "\u0002"],
   ["{", "\u0003"],
   ["}", "\u0004"],
+  ["*", "\u0005"],
 ];
 
 function cellText(cell) {
   for (const [ch, placeholder] of ESCAPES) cell = cell.replaceAll("\\" + ch, placeholder);
+  cell = cell.replace(/\*\*(.+?)\*\*/g, "$1"); // bold -> its text
+
+  // MDC span [text]{attrs} -> its text.
+  // Spans can nest in links and in other spans, so unwrap them first, from the inside out.
+  const span = /\[([^\[\]]*)\]\{[^}]*\}/g;
+  while (cell.search(span) !== -1) cell = cell.replace(span, "$1");
+
   cell = cell
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // markdown link -> its text
-    .replace(/\[([^\]]*)\]\{[^}]*\}/g, "$1") // MDC span [text]{attrs} -> its text
-    .replace(/\{[^}]*\}/g, "")               // leftover MDC attrs, e.g. on links
-    .replace(/<[^>]+>/g, "");                // inline HTML (spans, nobr)
+    .replace(/\[([^\[\]]*)\]\([^)]*\)/g, "$1") // markdown link -> its text
+    .replace(/\{[^}]*\}/g, "")                 // leftover MDC attrs, e.g. on links
+    .replace(/<[^>]+>/g, "");                  // inline HTML (spans, nobr)
   for (const [ch, placeholder] of ESCAPES) cell = cell.replaceAll(placeholder, ch);
   return cell.replace(/\\(.)/g, "$1").trim(); // remaining markdown escapes
 }
@@ -46,8 +53,9 @@ function parseTable(markdown) {
 
     const cells = line
       .replace(/\\\|/g, "\u0000")
+      .trim()
+      .replace(/^\||\|$/g, "") // the closing pipe is optional, and some rows omit it
       .split("|")
-      .slice(1, -1)
       .map((c) => cellText(c.replaceAll("\u0000", "|")));
 
     if (cells.some((c) => c.includes("ジャンル名"))) {
