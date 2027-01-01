@@ -1,6 +1,6 @@
 {
  "level": 46,
- "updated": "2026-12-04",
+ "updated": "2026-12-27",
  "songs": [
   {
    "key": "どうなっちゃったって::EX",
@@ -1883,6 +1883,14 @@
    "diffValue": "-0.072"
   },
   {
+   "key": "勇猛無比::EX",
+   "title": "勇猛無比",
+   "genre": "ブレイブロック",
+   "type": "EX",
+   "diffType": "中",
+   "diffValue": "+0.000"
+  },
+  {
    "key": "恋とメロンとキューピット::EX",
    "title": "恋とメロンとキューピット",
    "genre": "メロメロユーロ",
@@ -1897,14 +1905,6 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.322"
-  },
-  {
-   "key": "勇猛無比::EX",
-   "title": "勇猛無比",
-   "genre": "勇猛無比",
-   "type": "EX",
-   "diffType": "中",
-   "diffValue": "+0.000"
   },
   {
    "key": "ラブケミ::EX",

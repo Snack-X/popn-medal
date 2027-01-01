@@ -1,6 +1,6 @@
 {
  "level": 48,
- "updated": "2026-12-04",
+ "updated": "2026-12-27",
  "songs": [
   {
    "key": "POP-STEP-UP::EX",
@@ -1310,6 +1310,14 @@
    "key": "滲 ever since that moment::EX",
    "title": "滲 ever since that moment",
    "genre": "エモホップ",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
+  },
+  {
+   "key": "Snow Goose::EX",
+   "title": "Snow Goose",
+   "genre": "エレクトリックポンプ",
    "type": "EX",
    "diffType": null,
    "diffValue": null

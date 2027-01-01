@@ -1,6 +1,6 @@
 {
  "level": 45,
- "updated": "2026-12-04",
+ "updated": "2026-12-27",
  "songs": [
   {
    "key": "Bubble Bagpipe Hour::EX",
@@ -1713,6 +1713,14 @@
    "type": "EX",
    "diffType": "中",
    "diffValue": "+0.122"
+  },
+  {
+   "key": "I・MA・SU・GU ALL RIGHT! -Renewal-::EX",
+   "title": "I・MA・SU・GU ALL RIGHT! -Renewal-",
+   "genre": "ウィザウチュナイ-アハト-",
+   "type": "EX",
+   "diffType": null,
+   "diffValue": null
   },
   {
    "key": "ウミユリ海底譚::EX",
